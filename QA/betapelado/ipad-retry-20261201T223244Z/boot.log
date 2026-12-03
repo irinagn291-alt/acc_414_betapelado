@@ -1,0 +1,5 @@
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to boot device in current state: Booted
+Monitoring boot status for GF isolated manual-qa a15df20030bc4015bc6b3d2460fb6fa5 iPad Pro 13-inch (M5) (67983C24-6999-4842-8E7C-8E704540C8E6).
+Device already booted, nothing to do.
+

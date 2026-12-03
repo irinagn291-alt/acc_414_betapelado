@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "80CEC0BD-2ED5-47D0-B006-AF1632906A5D",
+        "deviceName" : "GF isolated manual-qa 5f0abe4979fd4156b5e7941ee4e687c1 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 2,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "PeladaPitch · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796176650.347,
+  "passedTests" : 2,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796176551.999,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "NiloChecks",
+      "testIdentifier" : 2,
+      "testIdentifierString" : "nChecks/test18CaptainBoardDragButtonAndMatchTape()",
+      "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test18CaptainBoardDragButtonAndMatchTape",
+      "testName" : "test18CaptainBoardDragButtonAndMatchTape()"
+    }
+  ],
+  "title" : "Test - PeladaPitch",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 3
+}

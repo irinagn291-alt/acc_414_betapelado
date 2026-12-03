@@ -1,0 +1,68 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "2561F473-3024-42BC-9C4C-226B9272EDB7",
+        "deviceName" : "GF isolated manual-qa 32079d567cc44cd3b65d548cd4d291b1 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 3,
+      "passedTests" : 3,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "PeladaPitch · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 3,
+  "finishTime" : 1796176400.418,
+  "passedTests" : 3,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796176135.071,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Failed to tap Button (First Match): No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate 'label == \"Going\" AND (NOT identifier BEGINSWITH \"rsvp-\")'`, given input App element pid: 97925",
+      "targetName" : "NiloChecks",
+      "testIdentifier" : 1,
+      "testIdentifierString" : "nChecks/test10CreateMatchRosterScoreAndPersistence()",
+      "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test10CreateMatchRosterScoreAndPersistence",
+      "testName" : "test10CreateMatchRosterScoreAndPersistence()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "NiloChecks",
+      "testIdentifier" : 3,
+      "testIdentifierString" : "nChecks/test18CaptainBoardDragButtonAndMatchTape()",
+      "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test18CaptainBoardDragButtonAndMatchTape",
+      "testName" : "test18CaptainBoardDragButtonAndMatchTape()"
+    },
+    {
+      "failureText" : "Failed to tap Button (First Match): No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate 'label == \"Going\" AND (NOT identifier BEGINSWITH \"rsvp-\")'`, given input App element pid: 98109",
+      "targetName" : "NiloChecks",
+      "testIdentifier" : 5,
+      "testIdentifierString" : "nChecks/test20AppNameInNotification()",
+      "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test20AppNameInNotification",
+      "testName" : "test20AppNameInNotification()"
+    }
+  ],
+  "title" : "Test - PeladaPitch",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 6
+}

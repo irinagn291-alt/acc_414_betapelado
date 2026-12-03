@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Target Application 'com.peladamanager.app'
+  ↪︎Find: Descendants matching type Any
+    ↪︎Find: Elements matching predicate 'label CONTAINS "14 / 15"'
+      ↪︎Find: First Match

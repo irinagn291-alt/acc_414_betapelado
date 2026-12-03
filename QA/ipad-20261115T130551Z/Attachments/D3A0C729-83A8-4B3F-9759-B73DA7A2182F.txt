@@ -1,0 +1,66 @@
+Application, 0x111bb3200, pid: 26770, label: 'Pelada Manager' <App element pid: 26770>
+  Window (Main), 0x111bb30c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4410589184.4>
+    Other, 0x111bb2f80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4411990528.6>
+    Other, 0x111bb2e40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4457562112.7>
+      Other, 0x111bb3700, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4457562752.9>
+        Other, 0x111bc8000, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4410640896.11>
+          Other, 0x111bc8140, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573646592.12>
+            Other, 0x111bc8280, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4411983872.13>
+              Other, 0x111bc83c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4457567872.14>
+                Other, 0x111bc8500, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4455337472.16>
+                  Other, 0x111bc8640, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4410643456.18>
+                    Other, 0x111bc8780, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573644832.23>
+                      Other, 0x111bc88c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573642752.28>
+                        Other, 0x111bc8a00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4455176192.29>
+                          NavigationBar, 0x111bc8b40, {{0.0, 32.0}, {1032.0, 54.0}}, identifier: '_TtGC7SwiftUI32NavigationStackHosting' <AX element pid: 26770, elementOrHash.elementID: 4455216640.30>
+                            Other, 0x111bc8c80, {{14.0, 36.0}, {187.0, 36.0}} <AX element pid: 26770, elementOrHash.elementID: 4585164544.33>
+                              Other, 0x111bc8dc0, {{14.0, 36.0}, {187.0, 36.0}} <AX element pid: 26770, elementOrHash.elementID: 4573648992.37>
+                                Button, 0x111bc8f00, {{14.0, 36.0}, {187.0, 36.0}}, identifier: 'teams', label: 'Pelada Manager' <AX element pid: 26770, elementOrHash.elementID: 4573647872.40>
+                                  Image, 0x111bc9040, {{22.5, 43.0}, {18.0, 22.0}}, identifier: 'shield.lefthalf.filled', label: 'Shield With The Left Half Filled' <AX element pid: 26770, elementOrHash.elementID: 4573656832.43>
+                                  StaticText, 0x111bc9180, {{48.0, 43.8}, {126.0, 20.5}}, label: 'Pelada Manager' <AX element pid: 26770, elementOrHash.elementID: 4573653632.44>
+                                  Image, 0x111bc92c0, {{181.0, 50.5}, {12.0, 7.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 26770, elementOrHash.elementID: 4573649632.45>
+                            Other, 0x111bc9400, {{982.0, 36.0}, {36.0, 36.0}} <AX element pid: 26770, elementOrHash.elementID: 4585161984.34>
+                              Other, 0x111bc9540, {{982.0, 36.0}, {36.0, 36.0}} <AX element pid: 26770, elementOrHash.elementID: 4573655392.38>
+                                Button, 0x111bc9680, {{984.5, 36.0}, {31.0, 36.0}}, identifier: 'settings', label: 'Settings' <AX element pid: 26770, elementOrHash.elementID: 4573644192.41>
+                          Other, 0x111bc97c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573454208.31>
+                            Other, 0x111bc9900, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4455182336.35>
+                              Other, 0x111bc9a40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573692928.39>
+                                Other, 0x111bc9b80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4575071840.42>
+                                  ScrollView, 0x111bc9cc0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4412083200.46>
+                                    Other, 0x111bc9e00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573453312.47>
+                                      Other, 0x111bc9f40, {{0.0, 0.0}, {1032.0, 126.0}} <AX element pid: 26770, elementOrHash.elementID: 4590338944.51>
+                                    Other, 0x111bca080, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4573452864.48>
+                                    Other, 0x111bca1c0, {{0.0, 86.0}, {1032.0, 578.5}} <AX element pid: 26770, elementOrHash.elementID: 4575235840.49>
+                                      StaticText, 0x111bca300, {{20.0, 106.0}, {343.5, 41.0}}, label: 'Your next great game.' <AX element pid: 26770, elementOrHash.elementID: 4573648192.52>
+                                      Image, 0x111bca440, {{966.5, 109.5}, {42.0, 42.0}}, identifier: 'soccerball', label: 'Soccer Ball' <AX element pid: 26770, elementOrHash.elementID: 4573656032.53>
+                                      StaticText, 0x111bca580, {{20.0, 152.0}, {275.0, 20.5}}, label: 'Bring the team. Make the memories.' <AX element pid: 26770, elementOrHash.elementID: 4573649152.54>
+                                      StaticText, 0x111bca6c0, {{51.5, 221.5}, {99.0, 14.5}}, label: 'Ready offline' <AX element pid: 26770, elementOrHash.elementID: 4652694688.360>
+                                      StaticText, 0x111bca800, {{321.3, 337.2}, {8.5, 14.5}}, label: 'Tactical lineup board' <AX element pid: 26770, elementOrHash.elementID: 4652695328.361>
+                                      StaticText, 0x111bca940, {{702.4, 337.2}, {8.0, 14.5}}, label: 'Tactical lineup board' <AX element pid: 26770, elementOrHash.elementID: 4457316128.362>
+                                      StaticText, 0x111bcaa80, {{274.0, 390.1}, {8.0, 14.5}}, label: 'Tactical lineup board' <AX element pid: 26770, elementOrHash.elementID: 4652695008.363>
+                                      StaticText, 0x111bcabc0, {{750.0, 390.1}, {8.0, 14.5}}, label: 'Tactical lineup board' <AX element pid: 26770, elementOrHash.elementID: 4652695168.364>
+                                      StaticText, 0x111bcad00, {{513.0, 438.4}, {6.0, 14.5}}, label: 'Tactical lineup board' <AX element pid: 26770, elementOrHash.elementID: 4652694848.365>
+                                      StaticText, 0x111bcae40, {{40.0, 501.0}, {336.0, 26.5}}, label: 'Good football starts with friends.' <AX element pid: 26770, elementOrHash.elementID: 4457311968.366>
+                                      StaticText, 0x111bcaf80, {{40.0, 541.5}, {701.5, 20.5}}, label: 'Create a team, add your players and plan a pickup match. Everything is saved on this device.' <AX element pid: 26770, elementOrHash.elementID: 4573646112.367>
+                                      Button, 0x111bcb0c0, {{40.0, 576.0}, {952.0, 48.5}}, identifier: 'create-team', label: 'Create team' <AX element pid: 26770, elementOrHash.elementID: 4573653472.368>
+                                        StaticText, 0x111bcb200, {{456.0, 590.0}, {122.0, 20.5}}, label: 'Create team' <AX element pid: 26770, elementOrHash.elementID: 4573646272.369>
+                                        Image, 0x111bcb340, {{456.0, 592.5}, {14.5, 14.5}}, identifier: 'plus', label: 'Add' <AX element pid: 26770, elementOrHash.elementID: 4573644512.370>
+                                    Other, 0x111bcb480, {{999.0, 86.0}, {30.0, 1258.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 26770, elementOrHash.elementID: 4455184896.50>
+                                      Other, 0x111bcb5c0, {{1026.0, 409.5}, {3.0, 931.5}} <AX element pid: 26770, elementOrHash.elementID: 4573458688.63>
+                                    Other, 0x111bcb700, {{999.0, 86.0}, {30.0, 1258.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 26770, elementOrHash.elementID: 4455184896.50>
+                                      Other, 0x111bcb840, {{1026.0, 409.5}, {3.0, 931.5}} <AX element pid: 26770, elementOrHash.elementID: 4573458688.63>
+                          Toolbar, 0x111bcb980, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'Toolbar', label: 'Toolbar' <AX element pid: 26770, elementOrHash.elementID: 4455176704.32>
+                            Other, 0x111bcbac0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4575238400.36>
+              Other, 0x111bcbc00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4410594304.15>
+                Other, 0x111bcbd40, {{0.0, 32.0}, {1032.0, 44.0}} <AX element pid: 26770, elementOrHash.elementID: 4410098560.17>
+                  Button, 0x111bcbe80, {{339.0, 36.0}, {113.5, 36.0}}, identifier: 'soccerball', label: 'Match day', Selected <AX element pid: 26770, elementOrHash.elementID: 4455212800.19>
+                    Button, 0x1128d0000, {{339.0, 36.0}, {113.5, 36.0}}, identifier: 'soccerball', label: 'Match day', Selected <AX element pid: 26770, elementOrHash.elementID: 4455344128.24>
+                  Button, 0x1128d0140, {{452.5, 36.0}, {82.0, 36.0}}, identifier: 'person.3.fill', label: 'Squad' <AX element pid: 26770, elementOrHash.elementID: 4455213568.20>
+                    Button, 0x1128d0280, {{452.5, 36.0}, {82.0, 36.0}}, identifier: 'person.3.fill', label: 'Squad' <AX element pid: 26770, elementOrHash.elementID: 4455345152.25>
+                  Button, 0x1128d03c0, {{534.5, 36.0}, {90.0, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Season' <AX element pid: 26770, elementOrHash.elementID: 4455214336.21>
+                    Button, 0x1128d0500, {{534.5, 36.0}, {90.0, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Season' <AX element pid: 26770, elementOrHash.elementID: 4455348736.26>
+                  Button, 0x1128d0640, {{624.5, 36.0}, {68.5, 36.0}}, identifier: 'bubble.left.and.bubble.right.fill', label: 'Club' <AX element pid: 26770, elementOrHash.elementID: 4455215104.22>
+                    Button, 0x1128d0780, {{624.5, 36.0}, {68.5, 36.0}}, identifier: 'bubble.left.and.bubble.right.fill', label: 'Club' <AX element pid: 26770, elementOrHash.elementID: 4455302144.27>
+  Window, 0x1128d08c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4585165824.5>
+    Other, 0x1128d0a00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4454958080.8>
+      Other, 0x1128d0b40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 26770, elementOrHash.elementID: 4454966784.10>

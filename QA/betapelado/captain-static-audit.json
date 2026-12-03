@@ -1,0 +1,27 @@
+{
+  "swift_files": 13,
+  "localization_keys": 349,
+  "locales": [
+    "da",
+    "de",
+    "en",
+    "en-AU",
+    "en-CA",
+    "en-GB",
+    "en-US",
+    "es",
+    "fi",
+    "fr",
+    "fr-CA",
+    "it",
+    "ja",
+    "ko",
+    "nb",
+    "nl",
+    "pt-BR",
+    "sv"
+  ],
+  "project_objects": 86,
+  "uuid_collisions": [],
+  "issues": []
+}

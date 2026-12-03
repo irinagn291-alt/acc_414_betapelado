@@ -1,0 +1,480 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project PeladaPitch.xcodeproj -scheme PeladaPitch -configuration Chalk -derivedDataPath Artifacts/BetapeladoQA -destination id=80CEC0BD-2ED5-47D0-B006-AF1632906A5D -jobs 2 -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- PELADA_CLOUD_PROVISIONED=NO ARCHS=arm64 "OTHER_SWIFT_FLAGS=$(inherited) -j2" -test-timeouts-enabled YES -default-test-execution-time-allowance 120 -maximum-test-execution-time-allowance 180 -resultBundlePath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/betapelado/captain-iphone-targeted-20261202T015522Z/Flow.xcresult "-only-testing:NiloChecks/nChecks/test10CreateMatchRosterScoreAndPersistence" "-only-testing:NiloChecks/nChecks/test18CaptainBoardDragButtonAndMatchTape" "-only-testing:NiloChecks/nChecks/test20AppNameInNotification" test-without-building
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    OTHER_SWIFT_FLAGS = $(inherited) -j2
+    PELADA_CLOUD_PROVISIONED = NO
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/betapelado/captain-iphone-targeted-20261202T015522Z/Flow.xcresult
+
+2026-12-02 04:55:58.232852+0300 NiloChecks-Runner[99038:49902274] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+objc[99038]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a328310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109a88398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Suite 'Selected tests' started at 2026-12-02 04:56:02.670.
+Test Suite 'NiloChecks.xctest' started at 2026-12-02 04:56:02.670.
+Test Suite 'nChecks' started at 2026-12-02 04:56:02.670.
+Test Case '-[NiloChecks.nChecks test10CreateMatchRosterScoreAndPersistence]' started.
+    t =     0.01s Start Test at 2026-12-02 04:56:02.677
+    t =     0.16s Set Up
+    t =     0.16s Open com.peladamanager.app
+    t =     0.16s     Launch com.peladamanager.app
+2026-12-02 04:56:02.924 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:56:02.924 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.49s         Setting up automation session
+    t =     4.39s         Wait for com.peladamanager.app to idle
+    t =     6.37s Waiting 15.0s for "create-team" Button to exist
+    t =     7.41s     Checking `Expect predicate `existsNoRetry == 1` for object "create-team" Button`
+    t =     7.41s         Checking existence of `"create-team" Button`
+    t =     7.55s Find the Target Application 'com.peladamanager.app'
+    t =     7.67s Added attachment named '01-first-launch'
+    t =     7.67s Tap "create-team" Button
+    t =     7.67s     Wait for com.peladamanager.app to idle
+    t =     7.68s     Find the "create-team" Button
+    t =     7.74s     Check for interrupting elements affecting "create-team" Button
+    t =     7.77s     Synthesize event
+    t =     8.18s     Wait for com.peladamanager.app to idle
+    t =     8.71s Tap "team-name" TextField
+    t =     8.71s     Wait for com.peladamanager.app to idle
+    t =     8.71s     Find the "team-name" TextField
+    t =     8.78s     Check for interrupting elements affecting "team-name" TextField
+    t =     8.82s     Synthesize event
+    t =     9.12s     Wait for com.peladamanager.app to idle
+    t =    10.02s Type 'QA Football' into "team-name" TextField
+    t =    10.02s     Wait for com.peladamanager.app to idle
+    t =    10.37s     Find the "team-name" TextField
+    t =    10.45s     Check for interrupting elements affecting "team-name" TextField
+    t =    10.49s     Synthesize event
+    t =    10.88s     Wait for com.peladamanager.app to idle
+    t =    10.88s Tap "save-team" Button
+    t =    10.88s     Wait for com.peladamanager.app to idle
+    t =    10.89s     Find the "save-team" Button
+    t =    11.09s     Check for interrupting elements affecting "save-team" Button
+    t =    11.14s     Synthesize event
+    t =    11.43s     Wait for com.peladamanager.app to idle
+    t =    11.83s Tap "Squad" Button
+    t =    11.83s     Wait for com.peladamanager.app to idle
+    t =    11.84s     Find the "Squad" Button
+    t =    11.86s     Check for interrupting elements affecting "person.3.fill" Button
+    t =    11.89s     Synthesize event
+    t =    12.19s     Wait for com.peladamanager.app to idle
+    t =    13.90s Tap "add-player" Button
+    t =    13.90s     Wait for com.peladamanager.app to idle
+    t =    13.90s     Find the "add-player" Button
+    t =    13.95s     Check for interrupting elements affecting "add-player" Button
+    t =    13.98s     Synthesize event
+    t =    14.27s     Wait for com.peladamanager.app to idle
+    t =    14.72s Tap "player-name" TextField
+    t =    14.72s     Wait for com.peladamanager.app to idle
+    t =    14.72s     Find the "player-name" TextField
+    t =    14.76s     Check for interrupting elements affecting "player-name" TextField
+    t =    14.79s     Synthesize event
+    t =    15.08s     Wait for com.peladamanager.app to idle
+    t =    15.36s Type 'Alex' into "player-name" TextField
+    t =    15.36s     Wait for com.peladamanager.app to idle
+    t =    15.36s     Find the "player-name" TextField
+    t =    15.40s     Check for interrupting elements affecting "player-name" TextField
+    t =    15.44s     Synthesize event
+    t =    15.71s     Wait for com.peladamanager.app to idle
+    t =    15.71s Tap "save-player" Button
+    t =    15.71s     Wait for com.peladamanager.app to idle
+    t =    15.71s     Find the "save-player" Button
+    t =    15.80s     Check for interrupting elements affecting "save-player" Button
+    t =    15.84s     Synthesize event
+    t =    16.13s     Wait for com.peladamanager.app to idle
+    t =    16.51s Waiting 5.0s for "Alex" StaticText to exist
+    t =    17.55s     Checking `Expect predicate `existsNoRetry == 1` for object "Alex" StaticText`
+    t =    17.55s         Checking existence of `"Alex" StaticText`
+    t =    17.59s Tap "Match day" Button
+    t =    17.59s     Wait for com.peladamanager.app to idle
+    t =    17.59s     Find the "Match day" Button
+    t =    17.61s     Check for interrupting elements affecting "soccerball" Button
+    t =    17.63s     Synthesize event
+    t =    17.92s     Wait for com.peladamanager.app to idle
+    t =    19.61s Tap "new-match" Button
+    t =    19.61s     Wait for com.peladamanager.app to idle
+    t =    19.62s     Find the "new-match" Button
+    t =    19.65s     Check for interrupting elements affecting "new-match" Button
+    t =    19.67s     Synthesize event
+    t =    19.96s     Wait for com.peladamanager.app to idle
+    t =    20.38s Tap "rival-name" TextField
+    t =    20.38s     Wait for com.peladamanager.app to idle
+    t =    20.38s     Find the "rival-name" TextField
+    t =    20.43s     Check for interrupting elements affecting "rival-name" TextField
+    t =    20.46s     Synthesize event
+    t =    20.75s     Wait for com.peladamanager.app to idle
+    t =    21.03s Type 'Park Friends' into "rival-name" TextField
+    t =    21.03s     Wait for com.peladamanager.app to idle
+    t =    21.03s     Find the "rival-name" TextField
+    t =    21.07s     Check for interrupting elements affecting "rival-name" TextField
+    t =    21.11s     Synthesize event
+    t =    21.51s     Wait for com.peladamanager.app to idle
+    t =    21.52s Tap "venue-name" TextField
+    t =    21.52s     Wait for com.peladamanager.app to idle
+    t =    21.52s     Find the "venue-name" TextField
+    t =    21.58s     Check for interrupting elements affecting "venue-name" TextField
+    t =    21.61s     Synthesize event
+    t =    21.90s     Wait for com.peladamanager.app to idle
+    t =    21.91s Type 'Local Field' into "venue-name" TextField
+    t =    21.91s     Wait for com.peladamanager.app to idle
+    t =    21.91s     Find the "venue-name" TextField
+    t =    21.96s     Check for interrupting elements affecting "venue-name" TextField
+    t =    21.99s     Synthesize event
+    t =    22.38s     Wait for com.peladamanager.app to idle
+    t =    22.38s Tap "save-match" Button
+    t =    22.38s     Wait for com.peladamanager.app to idle
+    t =    22.39s     Find the "save-match" Button
+    t =    22.49s     Check for interrupting elements affecting "save-match" Button
+    t =    22.53s     Synthesize event
+    t =    22.54s         Scroll element to visible
+    t =    22.54s         Find the "save-match" Button
+    t =    22.64s         Computed hit point {201, 500} after scrolling to visible
+    t =    22.93s     Wait for com.peladamanager.app to idle
+    t =    23.37s Waiting 8.0s for "Park Friends" StaticText to exist
+    t =    24.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Park Friends" StaticText`
+    t =    24.41s         Checking existence of `"Park Friends" StaticText`
+    t =    24.47s Tap "Park Friends" StaticText
+    t =    24.47s     Wait for com.peladamanager.app to idle
+    t =    24.47s     Find the "Park Friends" StaticText
+    t =    24.51s     Check for interrupting elements affecting "Park Friends" StaticText
+    t =    24.53s     Synthesize event
+    t =    24.82s     Wait for com.peladamanager.app to idle
+    t =    25.25s Find the "rsvp-Alex" Button
+    t =    25.30s Find the "rsvp-Alex" Button
+    t =    25.32s Find the Target Application 'com.peladamanager.app'
+    t =    25.33s Swipe up Target Application 'com.peladamanager.app'
+    t =    25.33s     Wait for com.peladamanager.app to idle
+    t =    25.33s     Find the Target Application 'com.peladamanager.app'
+    t =    25.35s     Check for interrupting elements affecting "Betapelado" Application
+    t =    25.37s     Synthesize event
+    t =    25.78s     Wait for com.peladamanager.app to idle
+    t =    26.24s Find the "rsvp-Alex" Button
+    t =    26.27s Find the "rsvp-Alex" Button
+    t =    26.29s Find the Target Application 'com.peladamanager.app'
+    t =    26.30s Find the "rsvp-Alex" Button
+    t =    26.32s Find the "rsvp-Alex" Button
+    t =    26.34s Find the Target Application 'com.peladamanager.app'
+    t =    26.36s Find the "rsvp-Alex" Button
+    t =    26.38s Find the "rsvp-Alex" Button
+    t =    26.40s Find the Target Application 'com.peladamanager.app'
+    t =    26.41s Waiting 5.0s for "rsvp-Alex" Button to exist
+    t =    27.45s     Checking `Expect predicate `existsNoRetry == 1` for object "rsvp-Alex" Button`
+    t =    27.45s         Checking existence of `"rsvp-Alex" Button`
+    t =    27.47s Tap "rsvp-Alex" Button
+    t =    27.47s     Wait for com.peladamanager.app to idle
+    t =    27.49s     Find the "rsvp-Alex" Button
+    t =    27.51s     Check for interrupting elements affecting "rsvp-Alex" Button
+    t =    27.53s     Synthesize event
+    t =    27.81s     Wait for com.peladamanager.app to idle
+    t =    28.23s Tap "reply-option-going" Button
+    t =    28.23s     Wait for com.peladamanager.app to idle
+    t =    28.23s     Find the "reply-option-going" Button
+    t =    28.28s     Check for interrupting elements affecting "reply-option-going" Button
+    t =    28.30s     Synthesize event
+    t =    28.59s     Wait for com.peladamanager.app to idle
+    t =    28.93s Find the "start-match" Button
+    t =    28.98s Find the "start-match" Button
+    t =    29.02s Find the "start-match" Button
+    t =    29.06s Find the "start-match" Button
+    t =    29.09s Tap "start-match" Button
+    t =    29.09s     Wait for com.peladamanager.app to idle
+    t =    29.09s     Find the "start-match" Button
+    t =    29.12s     Check for interrupting elements affecting "start-match" Button
+    t =    29.14s     Synthesize event
+    t =    29.43s     Wait for com.peladamanager.app to idle
+    t =    29.43s Waiting 5.0s for "record-goal" Button to exist
+    t =    30.47s     Checking `Expect predicate `existsNoRetry == 1` for object "record-goal" Button`
+    t =    30.47s         Checking existence of `"record-goal" Button`
+    t =    30.50s Tap "record-goal" Button
+    t =    30.50s     Wait for com.peladamanager.app to idle
+    t =    30.50s     Find the "record-goal" Button
+    t =    30.53s     Check for interrupting elements affecting "record-goal" Button
+    t =    30.55s     Synthesize event
+    t =    30.84s     Wait for com.peladamanager.app to idle
+    t =    31.23s Tap "save-goal" Button
+    t =    31.23s     Wait for com.peladamanager.app to idle
+    t =    31.23s     Find the "save-goal" Button
+    t =    31.29s     Check for interrupting elements affecting "save-goal" Button
+    t =    31.32s     Synthesize event
+    t =    31.60s     Wait for com.peladamanager.app to idle
+    t =    31.96s Find the Target Application 'com.peladamanager.app'
+    t =    32.04s Added attachment named '02-live-score'
+    t =    32.04s Tap "finish-match" Button
+    t =    32.04s     Wait for com.peladamanager.app to idle
+    t =    32.05s     Find the "finish-match" Button
+    t =    32.07s     Check for interrupting elements affecting "finish-match" Button
+    t =    32.09s     Synthesize event
+    t =    32.38s     Wait for com.peladamanager.app to idle
+    t =    32.74s Tap "confirm-action" Button
+    t =    32.74s     Wait for com.peladamanager.app to idle
+    t =    32.75s     Find the "confirm-action" Button
+    t =    32.80s     Check for interrupting elements affecting "confirm-action" Button
+    t =    32.82s     Synthesize event
+    t =    33.11s     Wait for com.peladamanager.app to idle
+    t =    33.45s Terminate com.peladamanager.app:99075
+    t =    34.51s Open com.peladamanager.app
+    t =    34.51s     Launch com.peladamanager.app
+2026-12-02 04:56:37.187 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:56:37.187 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    34.72s         Setting up automation session
+    t =    36.14s         Wait for com.peladamanager.app to idle
+    t =    37.60s Waiting 15.0s for "QA Football" StaticText to exist
+    t =    38.62s     Checking `Expect predicate `existsNoRetry == 1` for object "QA Football" StaticText`
+    t =    38.62s         Checking existence of `"QA Football" StaticText`
+    t =    38.67s Tap "Season" Button
+    t =    38.67s     Wait for com.peladamanager.app to idle
+    t =    38.68s     Find the "Season" Button
+    t =    38.69s     Check for interrupting elements affecting "Season" Button
+    t =    38.72s     Synthesize event
+    t =    39.02s     Wait for com.peladamanager.app to idle
+    t =    40.75s Find the Target Application 'com.peladamanager.app'
+    t =    40.83s Added attachment named '03-persisted-season'
+    t =    40.83s Tear Down
+Test Case '-[NiloChecks.nChecks test10CreateMatchRosterScoreAndPersistence]' passed (41.106 seconds).
+Test Case '-[NiloChecks.nChecks test18CaptainBoardDragButtonAndMatchTape]' started.
+    t =     0.00s Start Test at 2026-12-02 04:56:43.785
+    t =     0.02s Set Up
+    t =     0.02s Open com.peladamanager.app
+    t =     0.02s     Launch com.peladamanager.app
+    t =     0.02s         Terminate com.peladamanager.app:99143
+2026-12-02 04:56:44.846 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:56:44.846 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.72s         Wait for com.peladamanager.app to idle
+    t =     4.32s Waiting 12.0s for "open-next-match" Button to exist
+    t =     5.34s     Checking `Expect predicate `existsNoRetry == 1` for object "open-next-match" Button`
+    t =     5.34s         Checking existence of `"open-next-match" Button`
+    t =     5.45s Find the Target Application 'com.peladamanager.app'
+    t =     5.46s Find the "captain-brand" StaticText
+    t =     5.49s Find the Target Application 'com.peladamanager.app'
+    t =     5.57s Added attachment named 'captain-entry'
+    t =     5.57s Tap "open-next-match" Button
+    t =     5.57s     Wait for com.peladamanager.app to idle
+    t =     5.57s     Find the "open-next-match" Button
+    t =     5.59s     Check for interrupting elements affecting "open-next-match" Button
+    t =     5.61s     Synthesize event
+    t =     5.90s     Wait for com.peladamanager.app to idle
+    t =     6.28s Tap "balance-lineup" Button
+    t =     6.28s     Wait for com.peladamanager.app to idle
+    t =     6.29s     Find the "balance-lineup" Button
+    t =     6.32s     Check for interrupting elements affecting "balance-lineup" Button
+    t =     6.35s     Synthesize event
+    t =     6.64s     Wait for com.peladamanager.app to idle
+    t =     7.04s Waiting 6.0s for Button (First Match) to exist
+    t =     8.07s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =     8.07s         Checking existence of `Button (First Match)`
+    t =     8.10s Find the Button (First Match)
+    t =     8.14s Find the Target Application 'com.peladamanager.app'
+    t =     8.22s Added attachment named 'captain-action-before'
+    t =     8.22s Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.24s Find the Target Application 'com.peladamanager.app'
+    t =     8.26s Press "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button[0.50, 0.39] for 0.1 seconds, then drag to "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button[0.50, 0.39] -> (-128.6, 1.0) with velocity of 250.00 pixels per second, and then hold for 0.5 seconds 
+    t =     8.26s     Wait for com.peladamanager.app to idle
+    t =     8.26s     Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.28s     Check for interrupting elements affecting "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.30s     Synthesize event
+    t =     8.30s         Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.33s         Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.35s         Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.37s         Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     8.40s         Find the "lineup-player-81674f60-417a-4383-a7aa-3f3a7d9767ce" Button
+    t =     9.73s     Wait for com.peladamanager.app to idle
+    t =     9.74s Waiting 5.0s for Button (First Match) to exist
+    t =    10.76s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    10.76s         Checking existence of `Button (First Match)`
+    t =    10.79s Find the Target Application 'com.peladamanager.app'
+    t =    10.86s Added attachment named 'captain-action'
+    t =    10.87s Find the Button (First Match)
+    t =    10.90s Find the "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    10.93s Find the "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    10.96s Find the "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    11.00s Find the "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    11.03s Find the "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    11.05s Tap "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    11.05s     Wait for com.peladamanager.app to idle
+    t =    11.05s     Find the "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    11.08s     Check for interrupting elements affecting "put-on-field-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    11.10s     Synthesize event
+    t =    11.39s     Wait for com.peladamanager.app to idle
+    t =    11.72s Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    12.76s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 1)
+    t =    13.79s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 2)
+    t =    13.83s Swipe down Target Application 'com.peladamanager.app'
+    t =    13.83s     Wait for com.peladamanager.app to idle
+    t =    13.83s     Find the Target Application 'com.peladamanager.app'
+    t =    13.85s     Check for interrupting elements affecting "Betapelado" Application
+    t =    13.88s     Synthesize event
+    t =    14.30s     Wait for com.peladamanager.app to idle
+    t =    14.78s Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    15.82s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 1)
+    t =    16.85s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 2)
+    t =    16.89s Swipe down Target Application 'com.peladamanager.app'
+    t =    16.89s     Wait for com.peladamanager.app to idle
+    t =    16.89s     Find the Target Application 'com.peladamanager.app'
+    t =    16.91s     Check for interrupting elements affecting "Betapelado" Application
+    t =    16.94s     Synthesize event
+    t =    17.35s     Wait for com.peladamanager.app to idle
+    t =    17.83s Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    18.87s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 1)
+    t =    19.90s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 2)
+    t =    19.93s Swipe down Target Application 'com.peladamanager.app'
+    t =    19.93s     Wait for com.peladamanager.app to idle
+    t =    19.93s     Find the Target Application 'com.peladamanager.app'
+    t =    19.96s     Check for interrupting elements affecting "Betapelado" Application
+    t =    19.98s     Synthesize event
+    t =    20.40s     Wait for com.peladamanager.app to idle
+    t =    20.88s Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button
+    t =    21.91s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 1)
+    t =    22.95s     Find the "lineup-player-d2b2e69b-7fa3-453d-939b-036a5cf3eb3f" Button (retry 2)
+    t =    22.98s Swipe down Target Application 'com.peladamanager.app'
+    t =    22.98s     Wait for com.peladamanager.app to idle
+    t =    22.99s     Find the Target Application 'com.peladamanager.app'
+    t =    23.01s     Check for interrupting elements affecting "Betapelado" Application
+    t =    23.04s     Synthesize event
+    t =    23.46s     Wait for com.peladamanager.app to idle
+    t =    23.95s Waiting 5.0s for Button (First Match) to exist
+    t =    24.98s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    24.98s         Checking existence of `Button (First Match)`
+    t =    25.05s         Capturing element debug description
+    t =    25.98s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    25.98s         Checking existence of `Button (First Match)`
+    t =    26.04s         Capturing element debug description
+    t =    26.97s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    26.97s         Checking existence of `Button (First Match)`
+    t =    27.04s         Capturing element debug description
+    t =    27.96s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    27.96s         Checking existence of `Button (First Match)`
+    t =    28.02s         Capturing element debug description
+    t =    28.95s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    28.95s         Checking existence of `Button (First Match)`
+    t =    29.01s         Capturing element debug description
+    t =    29.01s     Checking existence of `Button (First Match)`
+    t =    29.06s Collecting debug information to assist test failure triage
+    t =    29.06s     Requesting snapshot of accessibility hierarchy for app with pid 99334
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift:380: error: -[NiloChecks.nChecks test18CaptainBoardDragButtonAndMatchTape] : XCTAssertTrue failed
+    t =    29.29s Tear Down
+Test Case '-[NiloChecks.nChecks test18CaptainBoardDragButtonAndMatchTape]' failed (29.522 seconds).
+Test Case '-[NiloChecks.nChecks test20AppNameInNotification]' started.
+    t =     0.00s Start Test at 2026-12-02 04:57:13.308
+    t =     0.02s Set Up
+    t =     0.02s Open com.peladamanager.app
+    t =     0.02s     Launch com.peladamanager.app
+    t =     0.02s         Terminate com.peladamanager.app:99334
+2026-12-02 04:57:14.350 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 04:57:14.350 xcodebuild[98998:49901624] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.25s         Setting up automation session
+    t =     2.89s         Wait for com.peladamanager.app to idle
+    t =     4.44s Tap "settings" Button
+    t =     4.44s     Wait for com.peladamanager.app to idle
+    t =     4.44s     Find the "settings" Button
+    t =     4.50s     Check for interrupting elements affecting "settings" Button
+    t =     4.54s     Synthesize event
+    t =     4.85s     Wait for com.peladamanager.app to idle
+    t =     5.34s Find the "Enable local reminders" Button
+    t =     5.43s Find the "Enable local reminders" Button
+    t =     5.50s Find the "Enable local reminders" Button
+    t =     5.57s Find the "Enable local reminders" Button
+    t =     5.64s Find the "Enable local reminders" Button
+    t =     5.71s Tap "Enable local reminders" Button
+    t =     5.71s     Wait for com.peladamanager.app to idle
+    t =     5.71s     Find the "Enable local reminders" Button
+    t =     5.78s     Check for interrupting elements affecting "Enable local reminders" Button
+    t =     5.81s     Synthesize event
+    t =     6.10s     Wait for com.peladamanager.app to idle
+    t =     6.36s Waiting 4.0s for "Allow" Button to exist
+    t =     7.37s     Checking `Expect predicate `existsNoRetry == 1` for object "Allow" Button`
+    t =     7.37s         Checking existence of `"Allow" Button`
+    t =     7.45s Tap "Allow" Button
+    t =     7.45s     Wait for com.apple.springboard to idle
+    t =     7.46s     Find the "Allow" Button
+    t =     7.48s     Check for interrupting elements affecting "Allow" Button
+    t =     7.50s     Synthesize event
+    t =     7.79s     Wait for com.apple.springboard to idle
+    t =     8.02s Waiting 8.0s for "Turn reminders off" Button to exist
+    t =     9.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Turn reminders off" Button`
+    t =     9.05s         Checking existence of `"Turn reminders off" Button`
+    t =     9.13s Tap "Done" Button
+    t =     9.13s     Wait for com.peladamanager.app to idle
+    t =     9.13s     Find the "Done" Button
+    t =     9.15s     Check for interrupting elements affecting "Done" Button
+    t =     9.18s     Synthesize event
+    t =     9.47s     Wait for com.peladamanager.app to idle
+    t =     9.85s Tap "open-next-match" Button
+    t =     9.85s     Wait for com.peladamanager.app to idle
+    t =     9.85s     Find the "open-next-match" Button
+    t =     9.89s     Check for interrupting elements affecting "open-next-match" Button
+    t =     9.90s     Synthesize event
+    t =    10.20s     Wait for com.peladamanager.app to idle
+    t =    10.55s Find the "rsvp-Nina" Button
+    t =    10.58s Find the "rsvp-Nina" Button
+    t =    10.61s Find the Target Application 'com.peladamanager.app'
+    t =    10.62s Swipe up Target Application 'com.peladamanager.app'
+    t =    10.62s     Wait for com.peladamanager.app to idle
+    t =    10.62s     Find the Target Application 'com.peladamanager.app'
+    t =    10.64s     Check for interrupting elements affecting "Betapelado" Application
+    t =    10.66s     Synthesize event
+    t =    11.08s     Wait for com.peladamanager.app to idle
+    t =    11.61s Find the "rsvp-Nina" Button
+    t =    11.64s Find the "rsvp-Nina" Button
+    t =    11.67s Find the Target Application 'com.peladamanager.app'
+    t =    11.69s Find the "rsvp-Nina" Button
+    t =    11.71s Find the "rsvp-Nina" Button
+    t =    11.73s Find the Target Application 'com.peladamanager.app'
+    t =    11.75s Find the "rsvp-Nina" Button
+    t =    11.77s Find the "rsvp-Nina" Button
+    t =    11.80s Find the Target Application 'com.peladamanager.app'
+    t =    11.81s Find the "rsvp-Nina" Button
+    t =    11.84s Find the "rsvp-Nina" Button
+    t =    11.86s Find the Target Application 'com.peladamanager.app'
+    t =    11.87s Find the "rsvp-Nina" Button
+    t =    11.90s Tap "rsvp-Nina" Button
+    t =    11.90s     Wait for com.peladamanager.app to idle
+    t =    11.90s     Find the "rsvp-Nina" Button
+    t =    11.92s     Check for interrupting elements affecting "rsvp-Nina" Button
+    t =    11.94s     Synthesize event
+    t =    12.23s     Wait for com.peladamanager.app to idle
+    t =    12.61s Tap "reply-option-going" Button
+    t =    12.61s     Wait for com.peladamanager.app to idle
+    t =    12.61s     Find the "reply-option-going" Button
+    t =    12.67s     Check for interrupting elements affecting "reply-option-going" Button
+    t =    12.70s     Synthesize event
+    t =    12.98s     Wait for com.peladamanager.app to idle
+    t =    13.33s Waiting 10.0s for Any (First Match) to exist
+    t =    14.36s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    14.36s         Checking existence of `Any (First Match)`
+    t =    14.40s         Capturing element debug description
+    t =    15.42s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    15.42s         Checking existence of `Any (First Match)`
+    t =    15.43s         Capturing element debug description
+    t =    16.35s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    16.36s         Checking existence of `Any (First Match)`
+    t =    16.39s Checking existence of `Any (First Match)`
+    t =    16.40s Find the Application 'com.apple.springboard'
+    t =    16.48s Added attachment named 'captain-notification-name'
+    t =    16.48s Tear Down
+Test Case '-[NiloChecks.nChecks test20AppNameInNotification]' passed (16.726 seconds).
+Test Suite 'nChecks' failed at 2026-12-02 04:57:30.034.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 87.354 (87.363) seconds
+Test Suite 'NiloChecks.xctest' failed at 2026-12-02 04:57:30.034.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 87.354 (87.364) seconds
+Test Suite 'Selected tests' failed at 2026-12-02 04:57:30.035.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 87.354 (87.365) seconds
+2026-12-02 04:57:30.341 xcodebuild[98998:49904348]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-02 04:57:30.346 xcodebuild[98998:49901624] [MT] IDETestOperationsObserverDebug: 98.300 elapsed -- Testing started completed.
+2026-12-02 04:57:30.346 xcodebuild[98998:49901624] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 04:57:30.346 xcodebuild[98998:49901624] [MT] IDETestOperationsObserverDebug: 98.300 sec, +98.300 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/betapelado/captain-iphone-targeted-20261202T015522Z/Flow.xcresult
+
+Failing tests:
+	nChecks.test18CaptainBoardDragButtonAndMatchTape()
+
+** TEST EXECUTE FAILED **
+
+Testing started

@@ -1,0 +1,6 @@
+Query chain:
+ →Find: Target Application 'com.peladamanager.app'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate 'identifier BEGINSWITH "lineup-player-"'
+      ↪︎Find: Elements matching predicate 'identifier == "lineup-player-4308c242-352e-4a0e-9cc9-74306b159edd" AND label ENDSWITH "Starter"'
+        ↪︎Find: First Match

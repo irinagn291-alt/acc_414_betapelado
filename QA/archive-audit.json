@@ -1,0 +1,15 @@
+{
+  "archive": "Artifacts/PeladaManager-Delivery.xcarchive",
+  "machine_traces": {},
+  "debug_fixtures_in_release": {},
+  "bundle": "app.lumeverde.pelada842",
+  "version": "1.2.4",
+  "build": "1427",
+  "minimumOS": "17.4",
+  "deviceFamilies": [
+    1,
+    2
+  ],
+  "cloudProvisionedSetting": "YES",
+  "signed": false
+}

@@ -1,0 +1,83 @@
+Betapelado — Captain’s console and Tier 1 verification
+=====================================================
+
+Product
+-------
+The Match Day screen uses a chalk pitch preview and warm team colors. The
+lineup board puts named magnets on the pitch and reserves on the touchline.
+A reserve can be dragged onto the pitch or promoted with a labeled button.
+The match screen has a stadium scoreboard and an editable event timeline.
+The original pitch, magnets, scoreboard and onboarding artwork use SwiftUI
+drawing and Canvas.
+Betapelado stays quiet during ordinary use. It has no soundtrack.
+
+The league includes 24 tournament templates and 36 formations for 4-a-side
+through 8-a-side. The captain can balance positions and minutes, swap players,
+set a substitution queue, see reminders, and open the public scoreboard.
+Attendance, minutes, the Everyone Plays a Half challenge, and pair chemistry
+are derived from match records. Corrections update the match, table, reports
+and award eligibility. The season table exports as Betapelado-standings.csv.
+
+Onboarding
+----------
+The opening scenes move from the captain’s magnet to two sides and then the
+stadium scoreboard. The original drawing changes its contour, palette and
+layer positions as the finger moves in either direction. A marker and
+buttons provide navigation. Skip and completion persist on relaunch.
+The final button opens the real Create Team screen. A silent simulator
+recording and actual intermediate frames show both directions. The XCTest
+also exercises the branch used for Reduce Motion through a launch argument.
+
+Localization and identity
+-------------------------
+All 15 requested regional choices resolve in Foundation. The app preserves
+Brazilian Portuguese and Spanish. Unsupported Russian falls back to US
+English. The main and widget bundles contain 349 strings plus four localized
+identity and permission keys each. Eight template profile identifiers are
+present across 18 resource locales. Template rounds and formations also have
+stable identifiers and model-level coverage. Each bundle displays the same
+case-sensitive name, Betapelado, in every locale. The launch storyboard,
+notification app identity, title in Settings, and CSV filename were checked.
+The app has no watchOS bundle.
+
+The visual sample is US English, German (Germany) and Japanese (Japan) on an
+iPhone. The content review covered the onboarding, Match Day, tournament
+profiles, the half challenge and pair awards. The latest word changes clarify
+half-time progress in Korean, the pair chemistry label in Japanese, and
+Danish and Norwegian terminology. User names remain in their original
+language. Regional English and Canadian French retain their own vocabulary
+where it differs and use regional formatting.
+
+Device results
+--------------
+iPhone 18 Pro, iOS 27.2: latest board test passed. It promotes one reserve
+by dragging and a second through the accessible button, saves the lineup,
+and removes a goal directly from the timeline. The score changes from 3–2
+to 2–2. Earlier runs of the redesigned app passed the six-team season,
+the complete onboarding flow, all Tier 1 language launches, RSVP and
+persistence, and the notification identity check.
+
+iPad Pro 13-inch (M5), iOS 27.2: four tests passed on the same final build.
+They cover the six-team season and share sheet, the substitution queue,
+lineup drag and button with the corrected scoreboard, and onboarding.
+In the six-team scenario the correction changes Alba vs. Fonte to 0–0,
+updates the scorer’s season tally from two to one and removes the chemistry
+medal. The actual share export contains six teams and 15 completed matches.
+Alba finishes with seven points and one goal.
+
+Evidence files
+--------------
+overview.png contains actual app screens from the two simulator sessions.
+onboarding.mp4 shows the continuous forward and reverse transitions and the
+Create Team action. The midpoint PNG files are frames from that recording.
+Betapelado-standings.csv is the final iPad export. The compiled bundle and
+system locale logs are compiled-bundle-audit.log and language-resolution.log.
+
+Scope of evidence
+-----------------
+Simulator evidence covers the reviewed interactions and the sampled visual
+locales. A complete visual sweep across every screen and region, physical
+hardware, and a live home-screen widget placement are outside this run.
+The widget extension was checked in the compiled product. Eleven host logic
+checks passed. The Scratch account and bundle identifier were preserved.
+Icon assets were untouched.

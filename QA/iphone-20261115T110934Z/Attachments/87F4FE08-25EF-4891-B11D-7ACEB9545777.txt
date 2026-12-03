@@ -1,0 +1,33 @@
+Failed to tap "confirm-action" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x107630730>.
+Sparse tree of matches:
+→Application, pid: 66066, label: 'Pelada Manager'
+  ↳Window (Main)
+    ↳Other
+      ↳Popover
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳Other
+                ↳Other
+                  ↳Other
+                    ↳Other
+                      ↳Other
+                        ↳Other
+                          ↳Other
+                            ↳Sheet, label: 'Finish and save this report? Confirmed players will be recorded as having played.'
+                              ↳Other
+                                ↳Other
+                                  ↳Other
+                                    ↳ScrollView
+                                      ↳Other
+                                        ↳Other
+                                          ↳Button, identifier: 'confirm-action', label: 'Confirm'
+                                            ↳Button, identifier: 'confirm-action', label: 'Confirm'
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 14;
+    "XC_kAXXCAttributeElementBaseType" = NSObject;
+    "XC_kAXXCAttributeElementType" = "SwiftUI.AccessibilityNode";
+    "XC_kAXXCAttributeTraits" = 1108101562369;
+}
+See test report attachments for more detail.

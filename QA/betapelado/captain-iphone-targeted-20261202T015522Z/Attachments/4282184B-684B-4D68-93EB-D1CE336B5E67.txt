@@ -1,0 +1,127 @@
+Application, 0x112da30c0, pid: 99334, label: 'Betapelado' <App element pid: 99334>
+  Window (Main), 0x112da0780, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4347887616.4>
+    Other, 0x112da0140, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4349341696.5>
+    Other, 0x112da0280, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4392476800.6>
+      Other, 0x112da03c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4392477440.7>
+        Other, 0x112da0500, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4347922944.8>
+          Other, 0x112da0640, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4523403744.9>
+            Other, 0x112da21c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4349330432.10>
+              Other, 0x112da2300, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4392478720.11>
+                Other, 0x112da2440, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4347460096.13>
+                  Other, 0x112da2580, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4347925504.15>
+                    Other, 0x112da26c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4523399744.18>
+                      Other, 0x112da2800, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4523397984.21>
+                        Other, 0x112da2940, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4392360448.24>
+                          NavigationBar, 0x112da2a80, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Match details' <AX element pid: 99334, elementOrHash.elementID: 4392185088.31>
+                            Button, 0x112da2bc0, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Back' <AX element pid: 99334, elementOrHash.elementID: 4392118144.104>
+                            StaticText, 0x112da2d00, {{147.3, 73.7}, {107.0, 20.7}}, label: 'Match details' <AX element pid: 99334, elementOrHash.elementID: 4392054272.308>
+                          Other, 0x112da2e40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4349166912.32>
+                            Other, 0x112da3200, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4392368640.43>
+                              Other, 0x112da3340, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4524121088.106>
+                                Other, 0x112da3480, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4581682912.107>
+                                  ScrollView, 0x112da35c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4527292416.108>
+                                    Other, 0x112da3700, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4349180800.109>
+                                      Other, 0x112da3840, {{0.0, 0.0}, {402.0, 156.0}} <AX element pid: 99334, elementOrHash.elementID: 4349350272.113>
+                                    Other, 0x112da3980, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4349180352.110>
+                                    Other, 0x112da3ac0, {{0.0, 116.0}, {402.0, 1681.7}} <AX element pid: 99334, elementOrHash.elementID: 4528543360.111>
+                                      StaticText, 0x112da3c00, {{49.0, 151.0}, {96.3, 14.3}}, label: 'Next match' <AX element pid: 99334, elementOrHash.elementID: 4589817120.114>
+                                      StaticText, 0x112da3d40, {{73.3, 186.3}, {74.3, 14.3}}, label: 'Green team' <AX element pid: 99334, elementOrHash.elementID: 4589815200.115>
+                                      StaticText, 0x112da3e80, {{246.8, 186.3}, {89.3, 14.3}}, label: 'Vila Laranja' <AX element pid: 99334, elementOrHash.elementID: 4589818560.116>
+                                      StaticText, 0x112d87200, {{35.0, 208.7}, {151.0, 51.0}}, identifier: 'home-score', label: '0' <AX element pid: 99334, elementOrHash.elementID: 4589817600.117>
+                                      StaticText, 0x112d852c0, {{216.0, 208.7}, {151.0, 51.0}}, identifier: 'away-score', label: '0' <AX element pid: 99334, elementOrHash.elementID: 4589818240.118>
+                                      StaticText, 0x112d87700, {{22.0, 294.7}, {141.3, 18.0}}, label: 'Dec 4 at 7:00 PM' <AX element pid: 99334, elementOrHash.elementID: 4589818400.119>
+                                      StaticText, 0x112d87840, {{334.3, 294.7}, {47.7, 18.0}}, label: '40 min' <AX element pid: 99334, elementOrHash.elementID: 4589820160.120>
+                                      StaticText, 0x112d87980, {{21.3, 334.0}, {137.0, 20.7}}, label: 'Quadra da Vila' <AX element pid: 99334, elementOrHash.elementID: 4589820640.121>
+                                      Button, 0x112d87ac0, {{20.0, 375.0}, {171.0, 44.0}}, identifier: 'balance-lineup', label: 'Balance lineups' <AX element pid: 99334, elementOrHash.elementID: 4589821280.122>
+                                        StaticText, 0x112d87c00, {{36.0, 388.1}, {141.0, 18.0}}, label: 'Balance lineups' <AX element pid: 99334, elementOrHash.elementID: 4589821120.173>
+                                        Image, 0x112d87d40, {{36.0, 389.3}, {16.0, 15.7}}, identifier: 'square.grid.3x3.topleft.filled', label: 'Square Grid 3x3 At The Top-Left Corner Of Filled' <AX element pid: 99334, elementOrHash.elementID: 4589820960.174>
+                                      Other, 0x112d87e80, {{20.0, 439.0}, {321.3, 110.3}} <AX element pid: 99334, elementOrHash.elementID: 4589822880.123>
+                                        Button, 0x10661fac0, {{20.0, 446.0}, {173.7, 44.0}}, label: 'Add to Calendar' <AX element pid: 99334, elementOrHash.elementID: 4589821760.175>
+                                          StaticText, 0x10944a080, {{36.0, 458.3}, {143.7, 18.4}}, label: 'Add to Calendar' <AX element pid: 99334, elementOrHash.elementID: 4589821600.200>
+                                          Image, 0x10944a1c0, {{36.0, 460.0}, {19.7, 16.7}}, identifier: 'calendar.badge.plus', label: 'Add To Calendar' <AX element pid: 99334, elementOrHash.elementID: 4589821440.201>
+                                        Button, 0x10944a440, {{205.0, 439.0}, {136.3, 58.3}}, label: 'Show countdown' <AX element pid: 99334, elementOrHash.elementID: 4589822240.176>
+                                          StaticText, 0x10944a300, {{220.3, 449.3}, {107.0, 38.0}}, label: 'Show countdown' <AX element pid: 99334, elementOrHash.elementID: 4589822080.202>
+                                          Image, 0x10944a580, {{220.3, 450.3}, {15.7, 15.7}}, identifier: 'timer', label: 'Timer' <AX element pid: 99334, elementOrHash.elementID: 4589821920.203>
+                                        Button, 0x10944a800, {{20.0, 505.3}, {137.3, 44.0}}, identifier: 'start-match', label: 'Start match' <AX element pid: 99334, elementOrHash.elementID: 4589822720.177>
+                                          StaticText, 0x10944a940, {{36.0, 518.3}, {107.3, 18.0}}, label: 'Start match' <AX element pid: 99334, elementOrHash.elementID: 4589822560.204>
+                                          Image, 0x10944a6c0, {{36.0, 520.3}, {12.3, 13.7}}, identifier: 'play.fill', label: 'Play' <AX element pid: 99334, elementOrHash.elementID: 4589822400.205>
+                                      StaticText, 0x10944aa80, {{20.0, 570.0}, {346.7, 30.3}}, label: 'A Lock Screen countdown can start within 8 hours of kickoff, while this app is open.' <AX element pid: 99334, elementOrHash.elementID: 4589823040.124>
+                                      Button, 0x109449400, {{20.0, 620.3}, {167.7, 35.0}}, label: 'Share match details' <AX element pid: 99334, elementOrHash.elementID: 4589823520.125>
+                                        StaticText, 0x109448500, {{20.0, 620.3}, {167.7, 35.0}}, label: 'Share match details' <AX element pid: 99334, elementOrHash.elementID: 4589823360.178>
+                                        Image, 0x1094488c0, {{22.0, 628.7}, {13.7, 18.3}}, identifier: 'square.and.arrow.up', label: 'Share' <AX element pid: 99334, elementOrHash.elementID: 4589823200.179>
+                                      StaticText, 0x109449a40, {{20.0, 675.3}, {346.0, 30.3}}, label: 'This shares the schedule as text. For collaborative RSVP and chat, use a private team invitation in Settings.' <AX element pid: 99334, elementOrHash.elementID: 4589823680.126>
+                                      StaticText, 0x109449e00, {{20.0, 725.7}, {145.3, 26.3}}, label: 'RSVP & lineup' <AX element pid: 99334, elementOrHash.elementID: 4589823840.127>
+                                      StaticText, 0x109449900, {{333.3, 728.7}, {48.7, 20.3}}, label: '10 / 12' <AX element pid: 99334, elementOrHash.elementID: 4589824000.128>
+                                      StaticText, 0x10944bd40, {{47.0, 796.2}, {11.0, 20.3}}, label: '1' <AX element pid: 99334, elementOrHash.elementID: 4589824160.129>
+                                      StaticText, 0x109449540, {{78.0, 787.0}, {36.0, 20.3}}, label: 'Rafa' <AX element pid: 99334, elementOrHash.elementID: 4589824320.130>
+                                      StaticText, 0x1094492c0, {{78.0, 811.3}, {114.7, 14.3}}, label: 'Vila Laranja · Starter' <AX element pid: 99334, elementOrHash.elementID: 4589824480.131>
+                                      Button, 0x109449180, {{287.0, 787.0}, {80.0, 38.7}}, identifier: 'rsvp-Rafa', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589824960.132>
+                                        StaticText, 0x109449040, {{299.0, 799.2}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589824640.180>
+                                        Image, 0x10944bc00, {{343.0, 803.3}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4589824800.181>
+                                      StaticText, 0x10944bac0, {{47.0, 884.8}, {11.0, 20.3}}, label: '2' <AX element pid: 99334, elementOrHash.elementID: 4589825120.133>
+                                      StaticText, 0x109449cc0, {{78.0, 875.7}, {25.0, 20.3}}, label: 'Bia' <AX element pid: 99334, elementOrHash.elementID: 4589825280.134>
+                                      StaticText, 0x109449f40, {{78.0, 900.0}, {114.7, 14.3}}, label: 'Vila Laranja · Starter' <AX element pid: 99334, elementOrHash.elementID: 4589825440.135>
+                                      Button, 0x112db8000, {{287.0, 876.0}, {80.0, 38.3}}, identifier: 'rsvp-Bia', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589825920.136>
+                                        StaticText, 0x112db8140, {{299.0, 887.8}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589825600.182>
+                                        Image, 0x112db8280, {{343.0, 892.0}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4589825760.183>
+                                      StaticText, 0x112db83c0, {{47.0, 973.5}, {11.0, 20.3}}, label: '4' <AX element pid: 99334, elementOrHash.elementID: 4589826080.137>
+                                      StaticText, 0x112db8500, {{78.0, 964.3}, {34.7, 20.3}}, label: 'Davi' <AX element pid: 99334, elementOrHash.elementID: 4589826240.138>
+                                      StaticText, 0x112db8640, {{78.0, 988.7}, {115.0, 14.3}}, label: 'Green team · Starter' <AX element pid: 99334, elementOrHash.elementID: 4589826400.139>
+                                      Button, 0x112db8780, {{287.0, 964.3}, {80.0, 38.7}}, identifier: 'rsvp-Davi', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589826880.140>
+                                        StaticText, 0x112db88c0, {{299.0, 976.5}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589826560.184>
+                                        Image, 0x112db8a00, {{343.0, 980.3}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4589826720.185>
+                                      StaticText, 0x112db8b40, {{47.0, 1062.2}, {11.0, 20.3}}, label: '6' <AX element pid: 99334, elementOrHash.elementID: 4589827040.141>
+                                      StaticText, 0x112db8c80, {{78.0, 1053.0}, {28.7, 20.3}}, label: 'Leo' <AX element pid: 99334, elementOrHash.elementID: 4589827200.142>
+                                      StaticText, 0x112db8dc0, {{78.0, 1077.3}, {114.7, 14.3}}, label: 'Vila Laranja · Starter' <AX element pid: 99334, elementOrHash.elementID: 4589827360.143>
+                                      Button, 0x112db8f00, {{287.0, 1053.0}, {80.0, 38.3}}, identifier: 'rsvp-Leo', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589827840.144>
+                                        StaticText, 0x112db9040, {{299.0, 1065.2}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589827520.186>
+                                        Image, 0x112db9180, {{343.0, 1069.0}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4589827680.187>
+                                      StaticText, 0x112db92c0, {{47.0, 1150.8}, {11.0, 20.3}}, label: '8' <AX element pid: 99334, elementOrHash.elementID: 4589828000.145>
+                                      StaticText, 0x112db9400, {{78.0, 1141.7}, {36.0, 20.3}}, label: 'Nina' <AX element pid: 99334, elementOrHash.elementID: 4589828160.146>
+                                      StaticText, 0x112db9540, {{78.0, 1166.0}, {115.0, 14.3}}, label: 'Green team · Starter' <AX element pid: 99334, elementOrHash.elementID: 4589828320.147>
+                                      Button, 0x112db9680, {{287.0, 1142.0}, {80.0, 38.3}}, identifier: 'rsvp-Nina', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589828800.148>
+                                        StaticText, 0x112db97c0, {{299.0, 1153.8}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589828480.188>
+                                        Image, 0x112db9900, {{343.0, 1158.0}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4589828640.189>
+                                      StaticText, 0x112db9a40, {{47.0, 1239.5}, {11.0, 20.3}}, label: '9' <AX element pid: 99334, elementOrHash.elementID: 4589828960.149>
+                                      StaticText, 0x112db9b80, {{78.0, 1230.3}, {35.7, 20.3}}, label: 'Caio' <AX element pid: 99334, elementOrHash.elementID: 4589829120.150>
+                                      StaticText, 0x112db9cc0, {{78.0, 1254.7}, {114.7, 14.3}}, label: 'Vila Laranja · Starter' <AX element pid: 99334, elementOrHash.elementID: 4589829280.151>
+                                      Button, 0x112db9e00, {{287.0, 1230.7}, {80.0, 38.3}}, identifier: 'rsvp-Caio', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589829760.152>
+                                        StaticText, 0x112db9f40, {{299.0, 1242.5}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4589829440.190>
+                                        Image, 0x112dba080, {{343.0, 1246.7}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4589829600.191>
+                                      StaticText, 0x112dba1c0, {{41.7, 1328.2}, {21.7, 20.3}}, label: '10' <AX element pid: 99334, elementOrHash.elementID: 4589829920.153>
+                                      StaticText, 0x112dba300, {{78.0, 1319.0}, {35.0, 20.3}}, label: 'Mari' <AX element pid: 99334, elementOrHash.elementID: 4394302144.154>
+                                      StaticText, 0x112dba440, {{78.0, 1343.3}, {111.3, 14.3}}, label: 'Vila Laranja · Bench' <AX element pid: 99334, elementOrHash.elementID: 4394301984.155>
+                                      Button, 0x112dba580, {{287.0, 1319.3}, {80.0, 38.3}}, identifier: 'rsvp-Mari', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4523403264.156>
+                                        StaticText, 0x112dba6c0, {{299.0, 1331.2}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4394301824.192>
+                                        Image, 0x112dba800, {{343.0, 1335.3}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4394301664.193>
+                                      StaticText, 0x112dba940, {{41.7, 1416.8}, {21.7, 20.3}}, label: '12' <AX element pid: 99334, elementOrHash.elementID: 4523403104.157>
+                                      StaticText, 0x112dbaa80, {{78.0, 1407.7}, {23.3, 20.3}}, label: 'Lia' <AX element pid: 99334, elementOrHash.elementID: 4523402944.158>
+                                      StaticText, 0x112dbabc0, {{78.0, 1432.0}, {115.0, 14.3}}, label: 'Green team · Starter' <AX element pid: 99334, elementOrHash.elementID: 4523402784.159>
+                                      Button, 0x112dbad00, {{287.0, 1408.0}, {80.0, 38.3}}, identifier: 'rsvp-Lia', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4581675392.160>
+                                        StaticText, 0x112dbae40, {{299.0, 1419.8}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4581674752.194>
+                                        Image, 0x112dbaf80, {{343.0, 1424.0}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4581675232.195>
+                                      StaticText, 0x112dbb0c0, {{41.7, 1505.5}, {21.7, 20.3}}, label: '13' <AX element pid: 99334, elementOrHash.elementID: 4581675552.161>
+                                      StaticText, 0x112dbb200, {{78.0, 1496.3}, {23.7, 20.3}}, label: 'Ivo' <AX element pid: 99334, elementOrHash.elementID: 4581678752.162>
+                                      StaticText, 0x112dbb340, {{78.0, 1520.7}, {111.7, 14.3}}, label: 'Green team · Bench' <AX element pid: 99334, elementOrHash.elementID: 4581678912.163>
+                                      Button, 0x112dbb480, {{287.0, 1496.7}, {80.0, 38.3}}, identifier: 'rsvp-Ivo', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4581679552.164>
+                                        StaticText, 0x112dbb5c0, {{299.0, 1508.5}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4581679072.196>
+                                        Image, 0x112dbb700, {{343.0, 1512.7}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4581679392.197>
+                                      StaticText, 0x112dbb840, {{41.7, 1594.2}, {21.7, 20.3}}, label: '17' <AX element pid: 99334, elementOrHash.elementID: 4581679232.165>
+                                      StaticText, 0x112dbb980, {{78.0, 1585.0}, {34.0, 20.3}}, label: 'Tom' <AX element pid: 99334, elementOrHash.elementID: 4581679712.166>
+                                      StaticText, 0x112dbbac0, {{78.0, 1609.3}, {115.0, 14.3}}, label: 'Green team · Starter' <AX element pid: 99334, elementOrHash.elementID: 4581680032.167>
+                                      Button, 0x112dbbc00, {{287.0, 1585.3}, {80.0, 38.3}}, identifier: 'rsvp-Tom', label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4581682112.168>
+                                        StaticText, 0x112dbbd40, {{299.0, 1597.2}, {34.7, 14.3}}, label: 'Going' <AX element pid: 99334, elementOrHash.elementID: 4581681632.198>
+                                        Image, 0x112dbbe80, {{343.0, 1601.3}, {10.7, 6.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 99334, elementOrHash.elementID: 4581681952.199>
+                                      Button, 0x112dc4000, {{20.0, 1679.0}, {81.3, 20.3}}, label: 'Edit match' <AX element pid: 99334, elementOrHash.elementID: 4581682272.169>
+                                      Button, 0x112dc4140, {{290.7, 1719.3}, {91.3, 18.0}}, label: 'Delete match' <AX element pid: 99334, elementOrHash.elementID: 4581681792.170>
+                                      Button, 0x112dc4280, {{20.0, 1757.3}, {104.3, 20.3}}, label: 'Cancel match' <AX element pid: 99334, elementOrHash.elementID: 4581682592.171>
+                                    Other, 0x112dc43c0, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 3 pages', value: 0% <AX element pid: 99334, elementOrHash.elementID: 4392220672.112>
+                                      Other, 0x112dc4500, {{396.0, 119.0}, {3.0, 329.3}} <AX element pid: 99334, elementOrHash.elementID: 4349346240.172>
+                                    Other, 0x112dc4640, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 3 pages', value: 0% <AX element pid: 99334, elementOrHash.elementID: 4392220672.112>
+                                      Other, 0x112dc4780, {{396.0, 119.0}, {3.0, 329.3}} <AX element pid: 99334, elementOrHash.elementID: 4349346240.172>
+                          Toolbar, 0x112dc48c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar' <AX element pid: 99334, elementOrHash.elementID: 4392360960.33>
+                            Other, 0x112dc4a00, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4510965888.44>
+              Other, 0x112dc4b40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4347891712.12>
+                Other, 0x112dc4c80, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 99334, elementOrHash.elementID: 4349340672.14>
+                  Other, 0x112dc4dc0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 99334, elementOrHash.elementID: 4348468672.16>
+                  Other, 0x112dc4f00, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 99334, elementOrHash.elementID: 4349341184.17>

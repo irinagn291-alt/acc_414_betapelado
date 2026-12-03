@@ -1,0 +1,9 @@
+Organise kickabouts and local leagues with Betapelado. Schedule fixtures, record who’s coming and balance sides before kick-off. Keep score and track substitutions during play, then share a match report and review the season’s numbers.
+
+Set a kick-off time, venue, match length and capacity. Manage your squad by shirt number and position, and build line-ups for four- to eight-a-side football. Move players between starters and reserves on the tactics board and set a substitution interval.
+
+Run the match clock, record goals and assists, and use the substitution queue to track minutes on the pitch. Open the full-screen scoreboard during or after a match. Review attendance and playing time when the match ends.
+
+Create round-robin leagues for 2–16 teams and follow fixtures by round. Completed results feed the table, which you can share as a CSV file. Review appearances, goals and assists across the season.
+
+Share team updates as signed files and manage posts in a moderated club room. Widgets show selected team information, including the next kick-off and latest result.

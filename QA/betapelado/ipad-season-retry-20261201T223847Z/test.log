@@ -1,0 +1,488 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project PeladaPitch.xcodeproj -scheme PeladaPitch -configuration Chalk -derivedDataPath Artifacts/BetapeladoQA -destination id=17CCC967-A993-4E93-980C-B5E9035BE0AC -parallel-testing-enabled NO -resultBundlePath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/betapelado/ipad-season-retry-20261201T223847Z/Flow.xcresult CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- PELADA_CLOUD_PROVISIONED=NO ARCHS=arm64 "-only-testing:NiloChecks/nChecks/test16SixTeamSeasonCorrectionExportAndPublicScoreboard" test
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    PELADA_CLOUD_PROVISIONED = NO
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/betapelado/ipad-season-retry-20261201T223847Z/Flow.xcresult
+
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'NiloChecks' in project 'PeladaPitch'
+        ➜ Explicit dependency on target 'LumePitch' in project 'PeladaPitch'
+    Target 'LumePitch' in project 'PeladaPitch'
+        ➜ Explicit dependency on target 'ViraBoard' in project 'PeladaPitch'
+    Target 'ViraBoard' in project 'PeladaPitch' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/ViraBoard.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Resources/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/LumePitch.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Resources/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Resources/Fieldmark.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/ViraBoard.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/LumePitch.build /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Resources/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 5f6ad86a769673d55994e3e4301e7973
+Build description path: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/XCBuildData/5f6ad86a769673d55994e3e4301e7973.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/PeladaPitch.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+ProcessInfoPlistFile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/ViraBoard.appex/Info.plist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Config/Board.plist (in target 'ViraBoard' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-infoPlistUtility /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Config/Board.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/ViraBoard.build/assetcatalog_generated_info.plist -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/ViraBoard.appex/Info.plist
+
+ProcessInfoPlistFile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/Info.plist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Config/Pitch.plist (in target 'LumePitch' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-infoPlistUtility /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Config/Pitch.plist -producttype com.apple.product-type.application -genpkginfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/LumePitch.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/PlugIns/ViraBoard.appex -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/Info.plist
+
+SwiftDriver NiloChecks normal arm64 com.apple.xcode.tools.swift.compiler (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name NiloChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.SwiftFileList -DDEBUG -DCHECKS -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager -experimental-emit-module-separately -disable-cmo
+
+CopySwiftLibs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app (in target 'LumePitch' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/Pelada\ Manager.debug.dylib --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/Frameworks --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/PlugIns --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/SystemExtensions --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/Pelada\ Manager.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/LumePitch.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ProcessInfoPlistFile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/Info.plist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/empty-NiloChecks.plist (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-infoPlistUtility /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/empty-NiloChecks.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/ProductTypeInfoPlistAdditions.plist -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/Info.plist
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ NiloChecks (in target 'NiloChecks' from project 'PeladaPitch')
+
+SwiftCompile normal arm64 (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    
+
+SwiftCompile normal arm64 Compiling\ NiloChecks.swift /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift (in target 'NiloChecks' from project 'PeladaPitch')
+
+SwiftCompile normal arm64 /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-SwiftPerFileCompile NiloChecks.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for NiloChecks (in target 'NiloChecks' from project 'PeladaPitch')
+
+SwiftDriver\ Compilation\ Requirements NiloChecks normal arm64 com.apple.xcode.tools.swift.compiler (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name NiloChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.SwiftFileList -DDEBUG -DCHECKS -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.swiftsourceinfo (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.swiftsourceinfo /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Copy /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.abi.json (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.abi.json /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling NiloChecks.swift (in target 'NiloChecks' from project 'PeladaPitch')
+
+SwiftDriver\ Compilation NiloChecks normal arm64 com.apple.xcode.tools.swift.compiler (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name NiloChecks -Onone @/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.SwiftFileList -DDEBUG -DCHECKS -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.4-simulator -g -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Index.noindex/DataStore -swift-version 5 -I /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j18 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex -sdk-module-cache-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks_const_extract_protocols.json -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-generated-files.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-own-target-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-all-target-headers.hmap -Xcc -iquote -Xcc /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks-project-headers.hmap -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/include -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources-normal/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources/arm64 -Xcc -I/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks-Swift.h -working-directory /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/NiloChecks normal (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.4-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/EagerLinkingTBDs/Chalk-iphonesimulator -L/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/EagerLinkingTBDs/Chalk-iphonesimulator -F/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks_lto.o -rdynamic -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/NiloChecks
+
+CopySwiftLibs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/NiloChecks --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/Frameworks --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/PlugIns --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/SystemExtensions --scan-folder /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.L9KO4x/Metal.xctoolchain --module-name NiloChecks --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 17.4 --bundle-identifier com.peladamanager.app.checks --output /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest --target-triple arm64-apple-ios17.4-simulator --binary-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest/NiloChecks --dependency-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks_dependency_info.dat --stringsdata-file /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.SwiftFileList --metadata-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks.DependencyMetadataFileList --static-metadata-file-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/NiloChecks.DependencyStaticMetadataFileList --swift-const-vals-list /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/PeladaPitch.build/Chalk-iphonesimulator/NiloChecks.build/Objects-normal/arm64/NiloChecks.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-02 01:38:49.448 appintentsmetadataprocessor[28970:49083685] Starting App Intents metadata extraction
+2026-12-02 01:38:49.457 appintentsmetadataprocessor[28970:49083685] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CodeSign /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app/PlugIns/NiloChecks.xctest
+
+CodeSign /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app (in target 'NiloChecks' from project 'PeladaPitch')
+    cd /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Products/Chalk-iphonesimulator/NiloChecks-Runner.app: replacing existing signature
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Artifacts/BetapeladoQA/SDKExplicitPrecompiledModules
+
+2026-12-02 01:38:52.857950+0300 NiloChecks-Runner[28985:49084179] [Default] Running tests...
+2026-12-02 01:38:52.912118+0300 NiloChecks-Runner[28985:49084179] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-02 01:38:55.084.
+Test Suite 'NiloChecks.xctest' started at 2026-12-02 01:38:55.084.
+Test Suite 'nChecks' started at 2026-12-02 01:38:55.084.
+Test Case '-[NiloChecks.nChecks test16SixTeamSeasonCorrectionExportAndPublicScoreboard]' started.
+    t =     0.00s Start Test at 2026-12-02 01:38:55.086
+    t =     0.02s Set Up
+    t =     0.03s Open com.peladamanager.app
+    t =     0.03s     Launch com.peladamanager.app
+2026-12-02 01:38:55.321 xcodebuild[28947:49083474] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-02 01:38:55.321 xcodebuild[28947:49083474] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[28985]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109d98310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109d4c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.68s         Setting up automation session
+    t =     4.56s         Wait for com.peladamanager.app to idle
+    t =     7.15s Tap "Season" Button
+    t =     7.15s     Wait for com.peladamanager.app to idle
+    t =     7.15s     Find the "Season" Button
+    t =     7.21s     Check for interrupting elements affecting "chart.bar.xaxis" Button
+    t =     7.30s         Wait for com.apple.springboard to idle
+    t =     7.31s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =     7.31s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =     7.32s     Synthesize event
+    t =     7.61s     Wait for com.peladamanager.app to idle
+    t =     8.96s Tap "league-directory" Button
+    t =     8.96s     Wait for com.peladamanager.app to idle
+    t =     8.97s     Find the "league-directory" Button
+    t =     9.02s     Check for interrupting elements affecting "league-directory" Button
+    t =     9.04s         Wait for com.apple.springboard to idle
+    t =     9.05s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =     9.05s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =     9.06s     Synthesize event
+    t =     9.35s     Wait for com.peladamanager.app to idle
+    t =     9.75s Waiting 12.0s for "open-league-Friday Six" Button to exist
+    t =    10.79s     Checking `Expect predicate `existsNoRetry == 1` for object "open-league-Friday Six" Button`
+    t =    10.79s         Checking existence of `"open-league-Friday Six" Button`
+    t =    10.82s Tap "open-league-Friday Six" Button
+    t =    10.82s     Wait for com.peladamanager.app to idle
+    t =    10.82s     Find the "open-league-Friday Six" Button
+    t =    10.84s     Check for interrupting elements affecting "open-league-Friday Six" Button
+    t =    10.86s         Wait for com.apple.springboard to idle
+    t =    10.88s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    10.88s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    10.88s     Synthesize event
+    t =    11.17s     Wait for com.peladamanager.app to idle
+    t =    11.58s Waiting 10.0s for Any (First Match) to exist
+    t =    12.62s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    12.62s         Checking existence of `Any (First Match)`
+    t =    12.71s Tap "Attendance & awards" Button
+    t =    12.71s     Wait for com.peladamanager.app to idle
+    t =    12.71s     Find the "Attendance & awards" Button
+    t =    12.79s     Check for interrupting elements affecting "Attendance & awards" Button
+    t =    12.83s         Wait for com.apple.springboard to idle
+    t =    12.84s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    12.85s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    12.85s     Synthesize event
+    t =    13.14s     Wait for com.peladamanager.app to idle
+    t =    13.53s Waiting 7.0s for "2 attended · 2 goals · 0 assists" StaticText to exist
+    t =    14.57s     Checking `Expect predicate `existsNoRetry == 1` for object "2 attended · 2 goals · 0 assists" StaticText`
+    t =    14.57s         Checking existence of `"2 attended · 2 goals · 0 assists" StaticText`
+    t =    14.60s Find the "Chemistry medal" StaticText
+    t =    14.64s Find the "Chemistry medal" StaticText
+    t =    14.68s Find the "Chemistry medal" StaticText
+    t =    14.71s Find the "Chemistry medal" StaticText
+    t =    14.74s Checking existence of `"Chemistry medal" StaticText`
+    t =    14.76s Tap Button (First Match)
+    t =    14.76s     Wait for com.peladamanager.app to idle
+    t =    14.76s     Find the Button (First Match)
+    t =    14.78s     Check for interrupting elements affecting "BackButton" Button
+    t =    14.80s         Wait for com.apple.springboard to idle
+    t =    14.82s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    14.82s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    14.82s     Synthesize event
+    t =    15.11s     Wait for com.peladamanager.app to idle
+    t =    15.45s Find the "Alba × Fonte" StaticText
+    t =    15.56s Find the "Alba × Fonte" StaticText
+    t =    15.70s Find the "Alba × Fonte" StaticText
+    t =    15.82s Find the "Alba × Fonte" StaticText
+    t =    15.93s Find the "Alba × Fonte" StaticText
+    t =    16.04s Find the "Alba × Fonte" StaticText
+    t =    16.14s Find the "Alba × Fonte" StaticText
+    t =    16.25s Find the "Alba × Fonte" StaticText
+    t =    16.36s Find the "Alba × Fonte" StaticText
+    t =    16.47s Tap "Alba × Fonte" StaticText
+    t =    16.47s     Wait for com.peladamanager.app to idle
+    t =    16.47s     Find the "Alba × Fonte" StaticText
+    t =    16.58s     Check for interrupting elements affecting "Alba × Fonte" StaticText
+    t =    16.62s         Wait for com.apple.springboard to idle
+    t =    16.63s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    16.63s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    16.64s     Synthesize event
+    t =    16.93s     Wait for com.peladamanager.app to idle
+    t =    17.31s Find the Button (First Match)
+    t =    17.39s Find the "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.43s Find the "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.47s Find the "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.50s Find the "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.54s Find the "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.57s Tap "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.57s     Wait for com.peladamanager.app to idle
+    t =    17.57s     Find the "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.60s     Check for interrupting elements affecting "edit-goal-7a0ceb52-9374-4c23-b9b0-07c74ec66b52" Button
+    t =    17.62s         Wait for com.apple.springboard to idle
+    t =    17.63s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    17.63s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    17.64s     Synthesize event
+    t =    17.92s     Wait for com.peladamanager.app to idle
+    t =    18.38s Tap "delete-goal" Button
+    t =    18.38s     Wait for com.peladamanager.app to idle
+    t =    18.38s     Find the "delete-goal" Button
+    t =    18.45s     Check for interrupting elements affecting "delete-goal" Button
+    t =    18.48s         Wait for com.apple.springboard to idle
+    t =    18.49s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    18.50s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    18.50s     Synthesize event
+    t =    18.79s     Wait for com.peladamanager.app to idle
+    t =    19.14s Tap "confirm-delete-goal" Button
+    t =    19.14s     Wait for com.peladamanager.app to idle
+    t =    19.15s     Find the "confirm-delete-goal" Button
+    t =    19.25s     Check for interrupting elements affecting "confirm-delete-goal" Button
+    t =    19.30s         Wait for com.apple.springboard to idle
+    t =    19.31s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    19.31s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    19.32s     Synthesize event
+    t =    19.61s     Wait for com.peladamanager.app to idle
+    t =    19.94s Find the "public-scoreboard" Button
+    t =    20.06s Swipe down Target Application 'com.peladamanager.app'
+    t =    20.06s     Wait for com.peladamanager.app to idle
+    t =    20.56s     Find the Target Application 'com.peladamanager.app'
+    t =    20.59s     Check for interrupting elements affecting "Betapelado" Application
+    t =    20.60s         Wait for com.apple.springboard to idle
+    t =    20.62s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    20.62s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    20.62s     Synthesize event
+    t =    21.04s     Wait for com.peladamanager.app to idle
+    t =    21.53s Find the "public-scoreboard" Button
+    t =    21.56s Find the "public-scoreboard" Button
+    t =    21.59s Find the "public-scoreboard" Button
+    t =    21.62s Find the "public-scoreboard" Button
+    t =    21.64s Tap "public-scoreboard" Button
+    t =    21.64s     Wait for com.peladamanager.app to idle
+    t =    21.64s     Find the "public-scoreboard" Button
+    t =    21.66s     Check for interrupting elements affecting "public-scoreboard" Button
+    t =    21.68s         Wait for com.apple.springboard to idle
+    t =    21.69s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    21.69s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    21.70s     Synthesize event
+    t =    21.99s     Wait for com.peladamanager.app to idle
+    t =    22.34s Find the "public-home-score" StaticText
+    t =    22.38s Find the "public-away-score" StaticText
+    t =    22.40s Find the Target Application 'com.peladamanager.app'
+    t =    22.53s Added attachment named 'betapelado-corrected-scoreboard'
+    t =    22.53s Tap "Done" Button
+    t =    22.53s     Wait for com.peladamanager.app to idle
+    t =    22.53s     Find the "Done" Button
+    t =    22.54s     Check for interrupting elements affecting "Done" Button
+    t =    22.56s         Wait for com.apple.springboard to idle
+    t =    22.57s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    22.57s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    22.57s     Synthesize event
+    t =    22.86s     Wait for com.peladamanager.app to idle
+    t =    23.18s Tap Button (First Match)
+    t =    23.18s     Wait for com.peladamanager.app to idle
+    t =    23.18s     Find the Button (First Match)
+    t =    23.21s     Check for interrupting elements affecting "BackButton" Button
+    t =    23.23s         Wait for com.apple.springboard to idle
+    t =    23.24s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    23.24s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    23.25s     Synthesize event
+    t =    23.54s     Wait for com.peladamanager.app to idle
+    t =    23.88s Find the "Duna × Estrela" StaticText
+    t =    25.04s     Find the "Duna × Estrela" StaticText (retry 1)
+    t =    26.17s     Find the "Duna × Estrela" StaticText (retry 2)
+    t =    26.29s Swipe up Target Application 'com.peladamanager.app'
+    t =    26.29s     Wait for com.peladamanager.app to idle
+    t =    26.30s     Find the Target Application 'com.peladamanager.app'
+    t =    26.33s     Check for interrupting elements affecting "Betapelado" Application
+    t =    26.36s         Wait for com.apple.springboard to idle
+    t =    26.37s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    26.37s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    26.37s     Synthesize event
+    t =    26.79s     Wait for com.peladamanager.app to idle
+    t =    28.89s Find the "Duna × Estrela" StaticText
+    t =    30.04s     Find the "Duna × Estrela" StaticText (retry 1)
+    t =    31.18s     Find the "Duna × Estrela" StaticText (retry 2)
+    t =    31.32s Swipe up Target Application 'com.peladamanager.app'
+    t =    31.32s     Wait for com.peladamanager.app to idle
+    t =    31.32s     Find the Target Application 'com.peladamanager.app'
+    t =    31.35s     Check for interrupting elements affecting "Betapelado" Application
+    t =    31.39s         Wait for com.apple.springboard to idle
+    t =    31.40s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    31.40s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    31.41s     Synthesize event
+    t =    31.82s     Wait for com.peladamanager.app to idle
+    t =    32.28s Find the "Duna × Estrela" StaticText
+    t =    32.40s Find the "Duna × Estrela" StaticText
+    t =    32.51s Find the "Duna × Estrela" StaticText
+    t =    32.63s Find the "Duna × Estrela" StaticText
+    t =    32.75s Find the "Duna × Estrela" StaticText
+    t =    32.86s Find the "Duna × Estrela" StaticText
+    t =    32.97s Find the "Duna × Estrela" StaticText
+    t =    33.09s Tap "Duna × Estrela" StaticText
+    t =    33.09s     Wait for com.peladamanager.app to idle
+    t =    33.09s     Find the "Duna × Estrela" StaticText
+    t =    33.20s     Check for interrupting elements affecting "Duna × Estrela" StaticText
+    t =    33.23s         Wait for com.apple.springboard to idle
+    t =    33.25s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    33.25s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    33.25s     Synthesize event
+    t =    33.53s     Wait for com.peladamanager.app to idle
+    t =    33.90s Tap "start-match" Button
+    t =    33.90s     Wait for com.peladamanager.app to idle
+    t =    33.91s     Find the "start-match" Button
+    t =    33.98s     Check for interrupting elements affecting "start-match" Button
+    t =    34.00s         Wait for com.apple.springboard to idle
+    t =    34.01s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    34.01s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    34.02s     Synthesize event
+    t =    34.30s     Wait for com.peladamanager.app to idle
+    t =    34.31s Waiting 8.0s for "finish-match" Button to exist
+    t =    35.34s     Checking `Expect predicate `existsNoRetry == 1` for object "finish-match" Button`
+    t =    35.34s         Checking existence of `"finish-match" Button`
+    t =    35.37s Tap "finish-match" Button
+    t =    35.37s     Wait for com.peladamanager.app to idle
+    t =    35.38s     Find the "finish-match" Button
+    t =    35.41s     Check for interrupting elements affecting "finish-match" Button
+    t =    35.42s         Wait for com.apple.springboard to idle
+    t =    35.44s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    35.44s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    35.44s     Synthesize event
+    t =    35.73s     Wait for com.peladamanager.app to idle
+    t =    36.06s Tap "confirm-action" Button
+    t =    36.06s     Wait for com.peladamanager.app to idle
+    t =    36.06s     Find the "confirm-action" Button
+    t =    36.12s     Check for interrupting elements affecting "confirm-action" Button
+    t =    36.15s         Wait for com.apple.springboard to idle
+    t =    36.16s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    36.16s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    36.17s     Synthesize event
+    t =    36.45s     Wait for com.peladamanager.app to idle
+    t =    36.79s Tap Button (First Match)
+    t =    36.79s     Wait for com.peladamanager.app to idle
+    t =    36.83s     Find the Button (First Match)
+    t =    36.87s     Check for interrupting elements affecting "BackButton" Button
+    t =    36.89s         Wait for com.apple.springboard to idle
+    t =    36.90s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    36.90s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    36.90s     Synthesize event
+    t =    37.19s     Wait for com.peladamanager.app to idle
+    t =    37.53s Find the "Attendance & awards" Button
+    t =    38.65s     Find the "Attendance & awards" Button (retry 1)
+    t =    39.77s     Find the "Attendance & awards" Button (retry 2)
+    t =    39.88s Swipe down Target Application 'com.peladamanager.app'
+    t =    39.88s     Wait for com.peladamanager.app to idle
+    t =    39.89s     Find the Target Application 'com.peladamanager.app'
+    t =    39.92s     Check for interrupting elements affecting "Betapelado" Application
+    t =    39.96s         Wait for com.apple.springboard to idle
+    t =    39.97s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    39.97s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    39.97s     Synthesize event
+    t =    40.39s     Wait for com.peladamanager.app to idle
+    t =    42.50s Find the "Attendance & awards" Button
+    t =    42.59s Find the "Attendance & awards" Button
+    t =    42.67s Find the "Attendance & awards" Button
+    t =    42.76s Find the "Attendance & awards" Button
+    t =    42.85s Find the "Attendance & awards" Button
+    t =    42.94s Find the "Attendance & awards" Button
+    t =    43.02s Find the "Attendance & awards" Button
+    t =    43.11s Find the "Attendance & awards" Button
+    t =    43.21s Find the "Attendance & awards" Button
+    t =    43.30s Checking existence of `Any (First Match)`
+    t =    43.37s Tap "Attendance & awards" Button
+    t =    43.37s     Wait for com.peladamanager.app to idle
+    t =    43.37s     Find the "Attendance & awards" Button
+    t =    43.44s     Check for interrupting elements affecting "Attendance & awards" Button
+    t =    43.48s         Wait for com.apple.springboard to idle
+    t =    43.50s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    43.50s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    43.50s     Synthesize event
+    t =    43.79s     Wait for com.peladamanager.app to idle
+    t =    44.15s Waiting 6.0s for "2 attended · 1 goals · 0 assists" StaticText to exist
+    t =    45.17s     Checking `Expect predicate `existsNoRetry == 1` for object "2 attended · 1 goals · 0 assists" StaticText`
+    t =    45.17s         Checking existence of `"2 attended · 1 goals · 0 assists" StaticText`
+    t =    45.22s Find the "2 matches together · 62 min together · 1 assisted goals" StaticText
+    t =    45.25s Find the "2 matches together · 62 min together · 1 assisted goals" StaticText
+    t =    45.27s Find the "2 matches together · 62 min together · 1 assisted goals" StaticText
+    t =    45.30s Find the "2 matches together · 62 min together · 1 assisted goals" StaticText
+    t =    45.33s Checking existence of `"Chemistry medal" StaticText`
+    t =    45.35s Find the Target Application 'com.peladamanager.app'
+    t =    45.48s Added attachment named 'betapelado-recalculated-report'
+    t =    45.48s Tap Button (First Match)
+    t =    45.48s     Wait for com.peladamanager.app to idle
+    t =    45.48s     Find the Button (First Match)
+    t =    45.50s     Check for interrupting elements affecting "BackButton" Button
+    t =    45.53s         Wait for com.apple.springboard to idle
+    t =    45.54s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    45.54s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    45.54s     Synthesize event
+    t =    45.83s     Wait for com.peladamanager.app to idle
+    t =    46.18s Find the "export-standings" Button
+    t =    46.23s Find the Target Application 'com.peladamanager.app'
+    t =    46.37s Added attachment named 'betapelado-final-table'
+    t =    46.37s Tap "export-standings" Button
+    t =    46.38s     Wait for com.peladamanager.app to idle
+    t =    46.38s     Find the "export-standings" Button
+    t =    46.42s     Check for interrupting elements affecting "export-standings" Button
+    t =    46.46s         Wait for com.apple.springboard to idle
+    t =    46.47s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    46.47s Ignoring failure to get hierarchy for remote element in process 28161 (Error getting main window kAXErrorServerNotFound)
+    t =    46.47s     Synthesize event
+    t =    46.76s     Wait for com.peladamanager.app to idle
+    t =    46.81s Waiting 10.0s for Any (First Match) to exist
+    t =    47.83s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    47.83s         Checking existence of `Any (First Match)`
+    t =    47.98s         Capturing element debug description
+    t =    48.90s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    48.90s         Checking existence of `Any (First Match)`
+    t =    49.03s         Capturing element debug description
+    t =    49.84s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    49.84s         Checking existence of `Any (First Match)`
+    t =    49.97s Find the Target Application 'com.peladamanager.app'
+    t =    50.12s Added attachment named 'betapelado-csv-share'
+    t =    50.13s Tear Down
+Test Case '-[NiloChecks.nChecks test16SixTeamSeasonCorrectionExportAndPublicScoreboard]' passed (50.398 seconds).
+Test Suite 'nChecks' passed at 2026-12-02 01:39:45.484.
+	 Executed 1 test, with 0 failures (0 unexpected) in 50.398 (50.400) seconds
+Test Suite 'NiloChecks.xctest' passed at 2026-12-02 01:39:45.484.
+	 Executed 1 test, with 0 failures (0 unexpected) in 50.398 (50.400) seconds
+Test Suite 'Selected tests' passed at 2026-12-02 01:39:45.485.
+	 Executed 1 test, with 0 failures (0 unexpected) in 50.398 (50.401) seconds
+2026-12-02 01:39:45.774 xcodebuild[28947:49083474] [MT] IDETestOperationsObserverDebug: 56.277 elapsed -- Testing started completed.
+2026-12-02 01:39:45.774 xcodebuild[28947:49083474] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-02 01:39:45.774 xcodebuild[28947:49083474] [MT] IDETestOperationsObserverDebug: 56.277 sec, +56.277 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/betapelado/ipad-season-retry-20261201T223847Z/Flow.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

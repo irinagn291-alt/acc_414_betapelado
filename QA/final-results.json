@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "run": "QA/ipad-20261115T130551Z",
+      "device": "iPad Pro 13-inch (M5)",
+      "os": "27.2",
+      "result": "Failed",
+      "total": 14,
+      "passed": 10,
+      "failed": 4,
+      "skipped": 0,
+      "warnings": [],
+      "failedCases": [
+        "test10CreateMatchRosterScoreAndPersistence()",
+        "test11ShowcaseAndModeration()",
+        "test14aLocalNotificationDelivery()",
+        "test15DeleteLocalProfile()"
+      ]
+    },
+    {
+      "run": "QA/iphone-20261115T110934Z",
+      "device": "iPhone 18 Pro",
+      "os": "27.2",
+      "result": "Failed",
+      "total": 13,
+      "passed": 11,
+      "failed": 2,
+      "skipped": 0,
+      "warnings": [
+        {
+          "issueType": "Runtime Warning",
+          "message": "Publishing changes from within view updates is not allowed, this will cause undefined behavior."
+        }
+      ],
+      "failedCases": [
+        "test10CreateMatchRosterScoreAndPersistence()",
+        "test13CalendarAndLocationDenied()"
+      ]
+    }
+  ],
+  "authenticated_cloudkit_end_to_end": "Not tested: publisher provisioning and two iCloud accounts required.",
+  "distribution_archive_signed": false
+}

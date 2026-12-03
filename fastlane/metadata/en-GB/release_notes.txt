@@ -1,0 +1,1 @@
+Version 1.2.4 covers fixture planning, attendance, line-ups, live scoring and substitutions, alongside match reports and local league standings. Team updates can be exchanged as signed files.

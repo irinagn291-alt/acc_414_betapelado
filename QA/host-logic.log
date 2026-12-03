@@ -1,0 +1,39 @@
+<stdin>:150:1: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+148 | 
+149 | let suite=nChecks()
+150 | try suite.test01MergeRetainsIndependentEditsAndTombstones(); print("PASS test01MergeRetainsIndependentEditsAndTombstones")
+    | `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+151 | try suite.test02SeasonUsesFinalProtocolsAndFrozenAttendance(); print("PASS test02SeasonUsesFinalProtocolsAndFrozenAttendance")
+152 | try suite.test03ClockPersistsElapsedTime(); print("PASS test03ClockPersistsElapsedTime")
+
+<stdin>:151:1: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+149 | let suite=nChecks()
+150 | try suite.test01MergeRetainsIndependentEditsAndTombstones(); print("PASS test01MergeRetainsIndependentEditsAndTombstones")
+151 | try suite.test02SeasonUsesFinalProtocolsAndFrozenAttendance(); print("PASS test02SeasonUsesFinalProtocolsAndFrozenAttendance")
+    | `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+152 | try suite.test03ClockPersistsElapsedTime(); print("PASS test03ClockPersistsElapsedTime")
+153 | try suite.test04WeeklyStreakAndMissedWeek(); print("PASS test04WeeklyStreakAndMissedWeek")
+
+<stdin>:153:1: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+151 | try suite.test02SeasonUsesFinalProtocolsAndFrozenAttendance(); print("PASS test02SeasonUsesFinalProtocolsAndFrozenAttendance")
+152 | try suite.test03ClockPersistsElapsedTime(); print("PASS test03ClockPersistsElapsedTime")
+153 | try suite.test04WeeklyStreakAndMissedWeek(); print("PASS test04WeeklyStreakAndMissedWeek")
+    | `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+154 | try suite.test05ChatFilterAndScorerValidation(); print("PASS test05ChatFilterAndScorerValidation")
+155 | try suite.test06FullLocalRoundTrip(); print("PASS test06FullLocalRoundTrip")
+
+<stdin>:154:1: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+152 | try suite.test03ClockPersistsElapsedTime(); print("PASS test03ClockPersistsElapsedTime")
+153 | try suite.test04WeeklyStreakAndMissedWeek(); print("PASS test04WeeklyStreakAndMissedWeek")
+154 | try suite.test05ChatFilterAndScorerValidation(); print("PASS test05ChatFilterAndScorerValidation")
+    | `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+155 | try suite.test06FullLocalRoundTrip(); print("PASS test06FullLocalRoundTrip")
+156 | 
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+PASS test01MergeRetainsIndependentEditsAndTombstones
+PASS test02SeasonUsesFinalProtocolsAndFrozenAttendance
+PASS test03ClockPersistsElapsedTime
+PASS test04WeeklyStreakAndMissedWeek
+PASS test05ChatFilterAndScorerValidation
+PASS test06FullLocalRoundTrip

@@ -1,0 +1,878 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project PeladaPitch.xcodeproj -scheme PeladaPitch -configuration Chalk -derivedDataPath Artifacts/BuildCheck -destination id=798D94E4-2E61-4EF4-90BC-037EC84C6E9F -parallel-testing-enabled NO -resultBundlePath /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/ipad-20261115T130551Z/Flow.xcresult CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- PELADA_CLOUD_PROVISIONED=NO ARCHS=arm64 test-without-building
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    PELADA_CLOUD_PROVISIONED = NO
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/ipad-20261115T130551Z/Flow.xcresult
+
+2026-11-15 16:06:12.707670+0300 NiloChecks-Runner[25955:7645462] [Default] Running tests...
+2026-11-15 16:06:12.740922+0300 NiloChecks-Runner[25955:7645462] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-15 16:06:16.155.
+Test Suite 'NiloChecks.xctest' started at 2026-11-15 16:06:16.155.
+Test Suite 'nChecks' started at 2026-11-15 16:06:16.155.
+Test Case '-[NiloChecks.nChecks test01MergeRetainsIndependentEditsAndTombstones]' started.
+    t =     0.01s Start Test at 2026-11-15 16:06:16.165
+    t =     0.17s Set Up
+    t =     0.21s Tear Down
+Test Case '-[NiloChecks.nChecks test01MergeRetainsIndependentEditsAndTombstones]' passed (0.259 seconds).
+Test Case '-[NiloChecks.nChecks test02SeasonUsesFinalProtocolsAndFrozenAttendance]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:16.422
+    t =     0.01s Set Up
+    t =     0.01s Tear Down
+Test Case '-[NiloChecks.nChecks test02SeasonUsesFinalProtocolsAndFrozenAttendance]' passed (0.054 seconds).
+Test Case '-[NiloChecks.nChecks test03ClockPersistsElapsedTime]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:16.476
+objc[25955]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109028310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1083ac398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.01s Set Up
+    t =     0.01s Tear Down
+Test Case '-[NiloChecks.nChecks test03ClockPersistsElapsedTime]' passed (0.046 seconds).
+Test Case '-[NiloChecks.nChecks test04WeeklyStreakAndMissedWeek]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:16.523
+    t =     0.01s Set Up
+    t =     0.02s Tear Down
+Test Case '-[NiloChecks.nChecks test04WeeklyStreakAndMissedWeek]' passed (0.052 seconds).
+Test Case '-[NiloChecks.nChecks test05ChatFilterAndScorerValidation]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:16.575
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[NiloChecks.nChecks test05ChatFilterAndScorerValidation]' passed (0.057 seconds).
+Test Case '-[NiloChecks.nChecks test06FullLocalRoundTrip]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:16.632
+    t =     0.02s Set Up
+    t =     0.02s Tear Down
+Test Case '-[NiloChecks.nChecks test06FullLocalRoundTrip]' passed (0.068 seconds).
+Test Case '-[NiloChecks.nChecks test09LocalizedColdStarts]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:16.700
+    t =     0.09s Set Up
+    t =     0.10s Open app.lumeverde.pelada842
+    t =     0.10s     Launch app.lumeverde.pelada842
+2026-11-15 16:06:17.108 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:06:17.108 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.43s         Setting up automation session
+    t =     3.55s         Wait for app.lumeverde.pelada842 to idle
+    t =     5.65s Waiting 12.0s for "A próxima grande pelada." StaticText to exist
+    t =     6.68s     Checking `Expect predicate `existsNoRetry == 1` for object "A próxima grande pelada." StaticText`
+    t =     6.68s         Checking existence of `"A próxima grande pelada." StaticText`
+    t =     6.85s Find the Target Application 'app.lumeverde.pelada842'
+    t =     7.08s Added attachment named 'locale-pt-BR'
+    t =     7.08s Terminate app.lumeverde.pelada842:26033
+    t =     8.14s Open app.lumeverde.pelada842
+    t =     8.14s     Launch app.lumeverde.pelada842
+2026-11-15 16:06:24.838 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:06:24.839 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     8.35s         Setting up automation session
+    t =    11.25s         Wait for app.lumeverde.pelada842 to idle
+    t =    13.15s Waiting 12.0s for "Tu próximo gran partido." StaticText to exist
+    t =    14.18s     Checking `Expect predicate `existsNoRetry == 1` for object "Tu próximo gran partido." StaticText`
+    t =    14.18s         Checking existence of `"Tu próximo gran partido." StaticText`
+    t =    14.30s Find the Target Application 'app.lumeverde.pelada842'
+    t =    14.44s Added attachment named 'locale-es'
+    t =    14.44s Terminate app.lumeverde.pelada842:26069
+    t =    15.49s Open app.lumeverde.pelada842
+    t =    15.49s     Launch app.lumeverde.pelada842
+2026-11-15 16:06:32.193 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:06:32.193 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    15.70s         Setting up automation session
+    t =    17.61s         Wait for app.lumeverde.pelada842 to idle
+    t =    19.55s Waiting 12.0s for "Euer nächstes Spiel." StaticText to exist
+    t =    20.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Euer nächstes Spiel." StaticText`
+    t =    20.59s         Checking existence of `"Euer nächstes Spiel." StaticText`
+    t =    20.73s Find the Target Application 'app.lumeverde.pelada842'
+    t =    20.91s Added attachment named 'locale-de'
+    t =    20.91s Terminate app.lumeverde.pelada842:26097
+    t =    21.99s Open app.lumeverde.pelada842
+    t =    21.99s     Launch app.lumeverde.pelada842
+2026-11-15 16:06:38.690 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:06:38.690 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    22.20s         Setting up automation session
+    t =    24.55s         Wait for app.lumeverde.pelada842 to idle
+    t =    26.60s Waiting 12.0s for "Votre prochain beau match." StaticText to exist
+    t =    27.64s     Checking `Expect predicate `existsNoRetry == 1` for object "Votre prochain beau match." StaticText`
+    t =    27.64s         Checking existence of `"Votre prochain beau match." StaticText`
+    t =    27.76s Find the Target Application 'app.lumeverde.pelada842'
+    t =    27.90s Added attachment named 'locale-fr'
+    t =    27.91s Terminate app.lumeverde.pelada842:26167
+    t =    28.96s Open app.lumeverde.pelada842
+    t =    28.96s     Launch app.lumeverde.pelada842
+2026-11-15 16:06:45.664 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:06:45.664 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    29.17s         Setting up automation session
+    t =    31.36s         Wait for app.lumeverde.pelada842 to idle
+    t =    33.28s Waiting 12.0s for "La prossima grande partita." StaticText to exist
+    t =    34.31s     Checking `Expect predicate `existsNoRetry == 1` for object "La prossima grande partita." StaticText`
+    t =    34.31s         Checking existence of `"La prossima grande partita." StaticText`
+    t =    34.46s Find the Target Application 'app.lumeverde.pelada842'
+    t =    34.63s Added attachment named 'locale-it'
+    t =    34.63s Terminate app.lumeverde.pelada842:26225
+    t =    35.69s Tear Down
+Test Case '-[NiloChecks.nChecks test09LocalizedColdStarts]' passed (35.836 seconds).
+Test Case '-[NiloChecks.nChecks test10CreateMatchRosterScoreAndPersistence]' started.
+    t =     0.00s Start Test at 2026-11-15 16:06:52.538
+    t =     0.02s Set Up
+    t =     0.02s Open app.lumeverde.pelada842
+    t =     0.02s     Launch app.lumeverde.pelada842
+2026-11-15 16:06:52.559 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:06:52.559 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.25s         Setting up automation session
+    t =     2.62s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.36s Waiting 15.0s for "create-team" Button to exist
+    t =     5.39s     Checking `Expect predicate `existsNoRetry == 1` for object "create-team" Button`
+    t =     5.39s         Checking existence of `"create-team" Button`
+    t =     5.46s Find the Target Application 'app.lumeverde.pelada842'
+    t =     5.59s Added attachment named '01-first-launch'
+    t =     5.59s Tap "create-team" Button
+    t =     5.59s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.59s     Find the "create-team" Button
+    t =     5.61s     Check for interrupting elements affecting "create-team" Button
+    t =     5.68s         Wait for com.apple.springboard to idle
+    t =     5.79s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.79s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.80s     Synthesize event
+    t =     6.23s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.26s Tap "team-name" TextField
+    t =     6.26s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.78s     Find the "team-name" TextField
+    t =     6.84s     Check for interrupting elements affecting "team-name" TextField
+    t =     6.87s         Wait for com.apple.springboard to idle
+    t =     6.88s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.88s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.88s     Synthesize event
+    t =     7.17s     Wait for app.lumeverde.pelada842 to idle
+    t =     8.10s Type 'QA Football' into "team-name" TextField
+    t =     8.10s     Wait for app.lumeverde.pelada842 to idle
+    t =     8.48s     Find the "team-name" TextField
+    t =     8.54s     Check for interrupting elements affecting "team-name" TextField
+    t =     8.58s         Wait for com.apple.springboard to idle
+    t =     8.60s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.61s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.62s     Synthesize event
+    t =     9.02s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.40s Tap "save-team" Button
+    t =     9.40s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.40s     Find the "save-team" Button
+    t =     9.44s     Check for interrupting elements affecting "save-team" Button
+    t =     9.47s         Wait for com.apple.springboard to idle
+    t =     9.48s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.49s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.49s     Synthesize event
+    t =     9.78s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.82s Tap "Squad" Button
+    t =     9.82s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.25s     Find the "Squad" Button
+    t =    10.29s Requesting snapshot of accessibility hierarchy for app with pid 26277
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift:64: error: -[NiloChecks.nChecks test10CreateMatchRosterScoreAndPersistence] : Failed to tap "Squad" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x108e48640>.
+Sparse tree of matches:
+→Application, pid: 26277, label: 'Pelada Manager'
+  ↳Window (Main)
+    ↳Other
+      ↳Other
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳Other
+                ↳Other
+                  ↳Button, identifier: 'person.3.fill', label: 'Squad'
+                    ↳Button, identifier: 'person.3.fill', label: 'Squad'
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323520;
+}
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323528;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370056;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370048;
+}
+Automation type mismatch: computed Button from legacy attributes vs Key from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 20;
+    "XC_kAXXCAttributeElementBaseType" = UIAccessibilityElement;
+    "XC_kAXXCAttributeElementType" = UIAccessibilityElementKBKey;
+    "XC_kAXXCAttributeTraits" = 8589934641;
+}
+Automation type mismatch: computed Button from legacy attributes vs Key from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 20;
+    "XC_kAXXCAttributeElementBaseType" = UIAccessibilityElement;
+    "XC_kAXXCAttributeElementType" = UIAccessibilityElementKBKey;
+    "XC_kAXXCAttributeTraits" = 8589936689;
+}
+See test report attachments for more detail.
+    t =    10.56s Tear Down
+Test Case '-[NiloChecks.nChecks test10CreateMatchRosterScoreAndPersistence]' failed (10.795 seconds).
+Test Case '-[NiloChecks.nChecks test11ShowcaseAndModeration]' started.
+    t =     0.00s Start Test at 2026-11-15 16:07:03.333
+    t =     0.01s Set Up
+    t =     0.01s Open app.lumeverde.pelada842
+    t =     0.01s     Launch app.lumeverde.pelada842
+    t =     0.02s         Terminate app.lumeverde.pelada842:26277
+2026-11-15 16:07:04.362 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:07:04.362 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.24s         Setting up automation session
+    t =     2.68s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.31s Waiting 15.0s for "Vila Verde FC" StaticText to exist
+    t =     5.34s     Checking `Expect predicate `existsNoRetry == 1` for object "Vila Verde FC" StaticText`
+    t =     5.34s         Checking existence of `"Vila Verde FC" StaticText`
+    t =     5.42s Find the Target Application 'app.lumeverde.pelada842'
+    t =     5.56s Added attachment named '04-matchday'
+    t =     5.56s Tap "Squad" Button
+    t =     5.56s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.56s     Find the "Squad" Button
+    t =     5.60s Requesting snapshot of accessibility hierarchy for app with pid 26380
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift:78: error: -[NiloChecks.nChecks test11ShowcaseAndModeration] : Failed to tap "Squad" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x108e48a50>.
+Sparse tree of matches:
+→Application, pid: 26380, label: 'Pelada Manager'
+  ↳Window (Main)
+    ↳Other
+      ↳Other
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳Other
+                ↳Other
+                  ↳Button, identifier: 'person.3.fill', label: 'Squad'
+                    ↳Button, identifier: 'person.3.fill', label: 'Squad'
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323520;
+}
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323528;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370056;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370048;
+}
+See test report attachments for more detail.
+    t =     5.64s Tear Down
+Test Case '-[NiloChecks.nChecks test11ShowcaseAndModeration]' failed (5.854 seconds).
+Test Case '-[NiloChecks.nChecks test12PermissionFallbacks]' started.
+    t =     0.00s Start Test at 2026-11-15 16:07:09.187
+    t =     0.01s Set Up
+    t =     0.02s Open app.lumeverde.pelada842
+    t =     0.02s     Launch app.lumeverde.pelada842
+    t =     0.02s         Terminate app.lumeverde.pelada842:26380
+2026-11-15 16:07:10.250 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:07:10.250 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.68s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.33s Waiting 10.0s for "settings" Button to exist
+    t =     5.36s     Checking `Expect predicate `existsNoRetry == 1` for object "settings" Button`
+    t =     5.36s         Checking existence of `"settings" Button`
+    t =     5.44s Tap "settings" Button
+    t =     5.44s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.44s     Find the "settings" Button
+    t =     5.48s     Check for interrupting elements affecting "settings" Button
+    t =     5.50s         Wait for com.apple.springboard to idle
+    t =     5.51s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.51s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.52s     Synthesize event
+    t =     5.81s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.32s Tap "Connect iCloud" Button
+    t =     6.32s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.33s     Find the "Connect iCloud" Button
+    t =     6.41s     Check for interrupting elements affecting "Connect iCloud" Button
+    t =     6.44s         Wait for com.apple.springboard to idle
+    t =     6.45s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.45s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.46s     Synthesize event
+    t =     6.74s     Wait for app.lumeverde.pelada842 to idle
+    t =     7.17s Waiting 5.0s for Alert (First Match) to exist
+    t =     8.20s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =     8.20s         Checking existence of `Alert (First Match)`
+    t =     8.21s Find the Target Application 'app.lumeverde.pelada842'
+    t =     8.35s Added attachment named '09-icloud-unavailable'
+    t =     8.35s Tap "OK" Button
+    t =     8.35s     Wait for app.lumeverde.pelada842 to idle
+    t =     8.35s     Find the "OK" Button
+    t =     8.39s     Check for interrupting elements affecting "OK" Button
+    t =     8.42s         Wait for com.apple.springboard to idle
+    t =     8.44s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.44s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.44s     Synthesize event
+    t =     8.73s     Wait for app.lumeverde.pelada842 to idle
+    t =     8.99s Tear Down
+Test Case '-[NiloChecks.nChecks test12PermissionFallbacks]' passed (9.236 seconds).
+Test Case '-[NiloChecks.nChecks test13CalendarAndLocationDenied]' started.
+    t =     0.00s Start Test at 2026-11-15 16:07:18.424
+    t =     0.02s Set Up
+    t =     0.02s Open app.lumeverde.pelada842
+    t =     0.02s     Launch app.lumeverde.pelada842
+    t =     0.02s         Terminate app.lumeverde.pelada842:26404
+2026-11-15 16:07:19.490 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:07:19.490 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.72s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.37s Waiting 12.0s for "Amigos da Vila" StaticText to exist
+    t =     5.40s     Checking `Expect predicate `existsNoRetry == 1` for object "Amigos da Vila" StaticText`
+    t =     5.41s         Checking existence of `"Amigos da Vila" StaticText`
+    t =     5.48s Tap "Amigos da Vila" StaticText
+    t =     5.48s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.49s     Find the "Amigos da Vila" StaticText
+    t =     5.53s     Check for interrupting elements affecting "Amigos da Vila" StaticText
+    t =     5.55s         Wait for com.apple.springboard to idle
+    t =     5.56s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.56s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.57s     Synthesize event
+    t =     5.86s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.34s Tap "Add to Calendar" Button
+    t =     6.34s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.34s     Find the "Add to Calendar" Button
+    t =     6.39s     Check for interrupting elements affecting "Add to Calendar" Button
+    t =     6.42s         Wait for com.apple.springboard to idle
+    t =     6.43s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.43s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.43s     Synthesize event
+    t =     6.72s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.73s Waiting 3.0s for "Don’t Allow" Button to exist
+    t =     7.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Don’t Allow" Button`
+    t =     7.75s         Checking existence of `"Don’t Allow" Button`
+    t =     7.79s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.79s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.79s Tap "Don’t Allow" Button
+    t =     7.79s     Wait for com.apple.springboard to idle
+    t =     7.79s     Find the "Don’t Allow" Button
+    t =     7.81s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.81s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.81s     Check for interrupting elements affecting "kTCCServiceCalendar-deny-button" Button
+    t =     7.82s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.83s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.83s     Synthesize event
+    t =     8.12s     Wait for com.apple.springboard to idle
+    t =     8.35s Waiting 5.0s for Alert (First Match) to exist
+    t =     9.38s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =     9.38s         Checking existence of `Alert (First Match)`
+    t =     9.39s Find the Target Application 'app.lumeverde.pelada842'
+    t =     9.52s Added attachment named '10-calendar-denied'
+    t =     9.52s Tap "OK" Button
+    t =     9.52s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.52s     Find the "OK" Button
+    t =     9.55s     Check for interrupting elements affecting "OK" Button
+    t =     9.59s         Wait for com.apple.springboard to idle
+    t =     9.60s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.60s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.60s     Synthesize event
+    t =     9.89s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.14s Tap Button (Element at index 0)
+    t =    10.14s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.14s     Find the Button (Element at index 0)
+    t =    10.17s     Check for interrupting elements affecting "BackButton" Button
+    t =    10.20s         Wait for com.apple.springboard to idle
+    t =    10.21s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.21s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.21s     Synthesize event
+    t =    10.51s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.85s Tap "new-match" Button
+    t =    10.85s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.85s     Find the "new-match" Button
+    t =    10.89s     Check for interrupting elements affecting "new-match" Button
+    t =    10.92s         Wait for com.apple.springboard to idle
+    t =    10.93s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.93s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.93s     Synthesize event
+    t =    11.22s     Wait for app.lumeverde.pelada842 to idle
+    t =    11.25s Tap "Choose from offline venues" Button
+    t =    11.25s     Wait for app.lumeverde.pelada842 to idle
+    t =    11.77s     Find the "Choose from offline venues" Button
+    t =    11.87s     Check for interrupting elements affecting "Choose from offline venues" Button
+    t =    11.91s         Wait for com.apple.springboard to idle
+    t =    11.92s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    11.92s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    11.92s     Synthesize event
+    t =    12.21s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.56s Tap "Sort nearby venues" Button
+    t =    12.56s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.57s     Find the "Sort nearby venues" Button
+    t =    12.63s     Check for interrupting elements affecting "Sort nearby venues" Button
+    t =    12.67s         Wait for com.apple.springboard to idle
+    t =    12.68s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.68s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.68s     Synthesize event
+    t =    12.97s     Wait for app.lumeverde.pelada842 to idle
+    t =    13.22s Waiting 3.0s for "Don’t Allow" Button to exist
+    t =    14.24s     Checking `Expect predicate `existsNoRetry == 1` for object "Don’t Allow" Button`
+    t =    14.24s         Checking existence of `"Don’t Allow" Button`
+    t =    14.25s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.25s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.26s Tap "Don’t Allow" Button
+    t =    14.26s     Wait for com.apple.springboard to idle
+    t =    14.26s     Find the "Don’t Allow" Button
+    t =    14.27s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.27s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.28s     Check for interrupting elements affecting "Don’t Allow" Button
+    t =    14.29s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.29s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.30s     Synthesize event
+    t =    14.59s     Wait for com.apple.springboard to idle
+    t =    14.82s Waiting 8.0s for "Parque do Piqueri" StaticText to exist
+    t =    15.84s     Checking `Expect predicate `existsNoRetry == 1` for object "Parque do Piqueri" StaticText`
+    t =    15.84s         Checking existence of `"Parque do Piqueri" StaticText`
+    t =    15.88s Find the Target Application 'app.lumeverde.pelada842'
+    t =    16.01s Added attachment named '11-offline-venues'
+    t =    16.01s Tear Down
+Test Case '-[NiloChecks.nChecks test13CalendarAndLocationDenied]' passed (16.243 seconds).
+Test Case '-[NiloChecks.nChecks test14aLocalNotificationDelivery]' started.
+    t =     0.00s Start Test at 2026-11-15 16:07:34.667
+    t =     0.02s Set Up
+    t =     0.02s Open app.lumeverde.pelada842
+    t =     0.02s     Launch app.lumeverde.pelada842
+    t =     0.02s         Terminate app.lumeverde.pelada842:26445
+2026-11-15 16:07:35.723 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:07:35.723 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.26s         Setting up automation session
+    t =     2.80s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.48s Waiting 12.0s for "settings" Button to exist
+    t =     5.51s     Checking `Expect predicate `existsNoRetry == 1` for object "settings" Button`
+    t =     5.51s         Checking existence of `"settings" Button`
+    t =     5.59s Tap "settings" Button
+    t =     5.59s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.59s     Find the "settings" Button
+    t =     5.63s     Check for interrupting elements affecting "settings" Button
+    t =     5.65s         Wait for com.apple.springboard to idle
+    t =     5.66s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.66s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.66s     Synthesize event
+    t =     5.95s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.43s Swipe up Target Application 'app.lumeverde.pelada842'
+    t =     6.43s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.43s     Find the Target Application 'app.lumeverde.pelada842'
+    t =     6.49s     Check for interrupting elements affecting "Pelada Manager" Application
+    t =     6.53s         Wait for com.apple.springboard to idle
+    t =     6.54s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.54s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.54s     Synthesize event
+    t =     6.96s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.05s Tap "Enable local reminders" Button
+    t =     9.05s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.06s     Find the "Enable local reminders" Button
+    t =     9.11s     Check for interrupting elements affecting "Enable local reminders" Button
+    t =     9.14s         Wait for com.apple.springboard to idle
+    t =     9.16s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.16s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.16s     Synthesize event
+    t =     9.45s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.70s Waiting 4.0s for "Allow" Button to exist
+    t =    10.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Allow" Button`
+    t =    10.73s         Checking existence of `"Allow" Button`
+    t =    10.76s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.76s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.76s Tap "Allow" Button
+    t =    10.76s     Wait for com.apple.springboard to idle
+    t =    10.76s     Find the "Allow" Button
+    t =    10.79s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.79s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.79s     Check for interrupting elements affecting "Allow" Button
+    t =    10.81s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.81s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.81s     Synthesize event
+    t =    11.10s     Wait for com.apple.springboard to idle
+    t =    11.34s Waiting 6.0s for "Turn reminders off" Button to exist
+    t =    12.37s     Checking `Expect predicate `existsNoRetry == 1` for object "Turn reminders off" Button`
+    t =    12.37s         Checking existence of `"Turn reminders off" Button`
+    t =    12.42s Tap "Done" Button
+    t =    12.42s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.42s     Find the "Done" Button
+    t =    12.46s     Check for interrupting elements affecting "Done" Button
+    t =    12.50s         Wait for com.apple.springboard to idle
+    t =    12.51s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.51s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.52s     Synthesize event
+    t =    12.80s     Wait for app.lumeverde.pelada842 to idle
+    t =    13.18s Tap "Amigos da Vila" StaticText
+    t =    13.18s     Wait for app.lumeverde.pelada842 to idle
+    t =    13.18s     Find the "Amigos da Vila" StaticText
+    t =    13.21s     Check for interrupting elements affecting "Amigos da Vila" StaticText
+    t =    13.24s         Wait for com.apple.springboard to idle
+    t =    13.25s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    13.25s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    13.25s     Synthesize event
+    t =    13.54s     Wait for app.lumeverde.pelada842 to idle
+    t =    14.02s Swipe up Target Application 'app.lumeverde.pelada842'
+    t =    14.02s     Wait for app.lumeverde.pelada842 to idle
+    t =    14.02s     Find the Target Application 'app.lumeverde.pelada842'
+    t =    14.05s     Check for interrupting elements affecting "Pelada Manager" Application
+    t =    14.09s         Wait for com.apple.springboard to idle
+    t =    14.10s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.10s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.10s     Synthesize event
+    t =    14.52s     Wait for app.lumeverde.pelada842 to idle
+    t =    14.98s Waiting 5.0s for "rsvp-Pedro" Button to exist
+    t =    16.01s     Checking `Expect predicate `existsNoRetry == 1` for object "rsvp-Pedro" Button`
+    t =    16.01s         Checking existence of `"rsvp-Pedro" Button`
+    t =    16.07s Tap "rsvp-Pedro" Button
+    t =    16.07s     Wait for app.lumeverde.pelada842 to idle
+    t =    16.22s     Find the "rsvp-Pedro" Button
+    t =    16.27s     Check for interrupting elements affecting "rsvp-Pedro" Button
+    t =    16.30s         Wait for com.apple.springboard to idle
+    t =    16.31s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    16.31s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    16.31s     Synthesize event
+    t =    16.61s     Wait for app.lumeverde.pelada842 to idle
+    t =    17.72s Tap "Going" Button
+    t =    17.73s     Wait for app.lumeverde.pelada842 to idle
+    t =    17.73s     Find the "Going" Button
+    t =    17.77s Requesting snapshot of accessibility hierarchy for app with pid 26524
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift:112: error: -[NiloChecks.nChecks test14aLocalNotificationDelivery] : Failed to tap "Going" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x108e48e10>.
+Sparse tree of matches:
+→Application, pid: 26524, label: 'Pelada Manager'
+  ↳Window (Main)
+    ↳Other
+    ⋅ ↳Other
+    ⋅   ↳Other
+    ⋅     ↳Other
+    ⋅       ↳Other
+    ⋅         ↳CollectionView
+    ⋅           ↳Cell
+    ⋅             ↳Button, label: 'Going'
+    ↳Other
+      ↳Other
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳Other
+                ↳Other
+                  ↳Other
+                    ↳Other
+                      ↳Other
+                        ↳Other
+                          ↳Other
+                            ↳Other
+                              ↳Other
+                                ↳Other
+                                  ↳ScrollView
+                                    ↳Other
+                                      ↳Button, identifier: 'rsvp-Rafa', label: 'Going'
+                                      ↳Button, identifier: 'rsvp-Caio', label: 'Going'
+                                      ↳Button, identifier: 'rsvp-Léo', label: 'Going'
+                                      ↳Button, identifier: 'rsvp-Davi', label: 'Going'
+                                      ↳Button, identifier: 'rsvp-Bruno', label: 'Going'
+                                      ↳Button, identifier: 'rsvp-Gui', label: 'Going'
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323528;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370056;
+}
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323520;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370048;
+}
+Automation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 14;
+    "XC_kAXXCAttributeElementBaseType" = NSObject;
+    "XC_kAXXCAttributeElementType" = "SwiftUI.AccessibilityNode";
+    "XC_kAXXCAttributeTraits" = 1108101562369;
+}
+See test report attachments for more detail.
+    t =    17.82s Tear Down
+Test Case '-[NiloChecks.nChecks test14aLocalNotificationDelivery]' failed (18.060 seconds).
+Test Case '-[NiloChecks.nChecks test14WidgetPreviewsAndCountdown]' started.
+    t =     0.00s Start Test at 2026-11-15 16:07:52.727
+    t =     0.01s Set Up
+    t =     0.01s Open app.lumeverde.pelada842
+    t =     0.01s     Launch app.lumeverde.pelada842
+    t =     0.01s         Terminate app.lumeverde.pelada842:26524
+2026-11-15 16:07:53.795 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:07:53.795 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     2.89s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.54s Waiting 12.0s for "Amigos da Vila" StaticText to exist
+    t =     5.57s     Checking `Expect predicate `existsNoRetry == 1` for object "Amigos da Vila" StaticText`
+    t =     5.57s         Checking existence of `"Amigos da Vila" StaticText`
+    t =     5.65s Tap "Amigos da Vila" StaticText
+    t =     5.65s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.66s     Find the "Amigos da Vila" StaticText
+    t =     5.69s     Check for interrupting elements affecting "Amigos da Vila" StaticText
+    t =     5.72s         Wait for com.apple.springboard to idle
+    t =     5.73s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.73s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.74s     Synthesize event
+    t =     6.03s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.42s Tap "Show countdown" Button
+    t =     6.42s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.42s     Find the "Show countdown" Button
+    t =     6.48s     Check for interrupting elements affecting "Show countdown" Button
+    t =     6.51s         Wait for com.apple.springboard to idle
+    t =     6.52s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.52s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.52s     Synthesize event
+    t =     6.81s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.82s Find the Target Application 'app.lumeverde.pelada842'
+    t =     6.94s Added attachment named '12-countdown'
+    t =     6.94s Checking existence of `Alert (First Match)`
+    t =     6.99s Pressing Home button
+    t =     7.46s Find the Application 'com.apple.springboard'
+    t =     7.52s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.52s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     7.73s Added attachment named '12a-system-countdown'
+    t =     7.73s Press Application 'com.apple.springboard'[0.50, 0.04] for 1.0 seconds
+    t =     7.73s     Wait for com.apple.springboard to idle
+    t =     8.25s     Find the Application 'com.apple.springboard'
+    t =     8.29s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.29s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.30s     Check for interrupting elements affecting " " Application
+    t =     8.32s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.32s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.33s     Synthesize event
+    t =     8.33s         Find the Application 'com.apple.springboard'
+    t =     8.34s             Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.34s             Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.35s         Find the Application 'com.apple.springboard'
+    t =     8.36s             Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.36s             Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.37s         Find the Application 'com.apple.springboard'
+    t =     8.39s             Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     8.39s             Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.61s     Wait for com.apple.springboard to idle
+    t =     9.61s Find the Application 'com.apple.springboard'
+    t =     9.63s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.63s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.85s Added attachment named '12b-expanded-countdown'
+    t =     9.85s Open app.lumeverde.pelada842
+    t =     9.85s     Activate app.lumeverde.pelada842
+    t =     9.89s         Wait for app.lumeverde.pelada842 to idle
+    t =     9.92s Tap Button (Element at index 0)
+    t =     9.92s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.92s     Find the Button (Element at index 0)
+    t =     9.96s     Check for interrupting elements affecting "BackButton" Button
+    t =    10.02s         Wait for com.apple.springboard to idle
+    t =    10.68s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.68s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.69s     Synthesize event
+    t =    11.00s     Wait for app.lumeverde.pelada842 to idle
+    t =    11.33s Tap "settings" Button
+    t =    11.33s     Wait for app.lumeverde.pelada842 to idle
+    t =    11.33s     Find the "settings" Button
+    t =    11.37s     Check for interrupting elements affecting "settings" Button
+    t =    11.39s         Wait for com.apple.springboard to idle
+    t =    11.40s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    11.40s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    11.41s     Synthesize event
+    t =    11.70s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.15s Swipe up Target Application 'app.lumeverde.pelada842'
+    t =    12.15s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.15s     Find the Target Application 'app.lumeverde.pelada842'
+    t =    12.22s     Check for interrupting elements affecting "Pelada Manager" Application
+    t =    12.26s         Wait for com.apple.springboard to idle
+    t =    12.27s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.27s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.27s     Synthesize event
+    t =    12.69s     Wait for app.lumeverde.pelada842 to idle
+    t =    14.80s Tap "Widgets" Button
+    t =    14.80s     Wait for app.lumeverde.pelada842 to idle
+    t =    14.80s     Find the "Widgets" Button
+    t =    14.87s     Check for interrupting elements affecting "Widgets" Button
+    t =    14.91s         Wait for com.apple.springboard to idle
+    t =    14.92s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.92s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    14.92s     Synthesize event
+    t =    15.21s     Wait for app.lumeverde.pelada842 to idle
+    t =    15.57s Find the Target Application 'app.lumeverde.pelada842'
+    t =    15.73s Added attachment named '13-widget-previews'
+    t =    15.73s Swipe up Target Application 'app.lumeverde.pelada842'
+    t =    15.73s     Wait for app.lumeverde.pelada842 to idle
+    t =    15.73s     Find the Target Application 'app.lumeverde.pelada842'
+    t =    15.76s     Check for interrupting elements affecting "Pelada Manager" Application
+    t =    15.80s         Wait for com.apple.springboard to idle
+    t =    15.81s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    15.81s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    15.82s     Synthesize event
+    t =    16.24s     Wait for app.lumeverde.pelada842 to idle
+    t =    17.58s Find the Target Application 'app.lumeverde.pelada842'
+    t =    17.74s Added attachment named '14-large-widget'
+    t =    17.74s Tear Down
+Test Case '-[NiloChecks.nChecks test14WidgetPreviewsAndCountdown]' passed (18.019 seconds).
+Test Case '-[NiloChecks.nChecks test15DeleteLocalProfile]' started.
+    t =     0.00s Start Test at 2026-11-15 16:08:10.747
+    t =     0.02s Set Up
+    t =     0.02s Open app.lumeverde.pelada842
+    t =     0.02s     Launch app.lumeverde.pelada842
+    t =     0.02s         Terminate app.lumeverde.pelada842:26635
+2026-11-15 16:08:11.809 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 16:08:11.809 xcodebuild[25879:7644470] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     2.78s         Wait for app.lumeverde.pelada842 to idle
+    t =     4.47s Waiting 12.0s for "settings" Button to exist
+    t =     5.48s     Checking `Expect predicate `existsNoRetry == 1` for object "settings" Button`
+    t =     5.49s         Checking existence of `"settings" Button`
+    t =     5.59s Tap "settings" Button
+    t =     5.59s     Wait for app.lumeverde.pelada842 to idle
+    t =     5.59s     Find the "settings" Button
+    t =     5.62s     Check for interrupting elements affecting "settings" Button
+    t =     5.64s         Wait for com.apple.springboard to idle
+    t =     5.66s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.66s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     5.66s     Synthesize event
+    t =     5.95s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.42s Swipe up Target Application 'app.lumeverde.pelada842'
+    t =     6.42s     Wait for app.lumeverde.pelada842 to idle
+    t =     6.42s     Find the Target Application 'app.lumeverde.pelada842'
+    t =     6.48s     Check for interrupting elements affecting "Pelada Manager" Application
+    t =     6.52s         Wait for com.apple.springboard to idle
+    t =     6.53s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.53s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     6.53s     Synthesize event
+    t =     6.95s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.06s Tap "Export my data" Button
+    t =     9.06s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.06s     Find the "Export my data" Button
+    t =     9.13s     Check for interrupting elements affecting "Export my data" Button
+    t =     9.17s         Wait for com.apple.springboard to idle
+    t =     9.18s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.18s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.19s     Synthesize event
+    t =     9.48s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.75s Swipe up Target Application 'app.lumeverde.pelada842'
+    t =     9.75s     Wait for app.lumeverde.pelada842 to idle
+    t =     9.75s     Find the Target Application 'app.lumeverde.pelada842'
+    t =     9.80s     Check for interrupting elements affecting "Pelada Manager" Application
+    t =     9.84s         Wait for com.apple.springboard to idle
+    t =     9.85s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.85s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =     9.86s     Synthesize event
+    t =    10.27s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.73s Tap "Delete profile & all my data" Button
+    t =    10.73s     Wait for app.lumeverde.pelada842 to idle
+    t =    10.73s     Find the "Delete profile & all my data" Button
+    t =    10.78s     Check for interrupting elements affecting "Delete profile & all my data" Button
+    t =    10.82s         Wait for com.apple.springboard to idle
+    t =    10.84s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.84s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    10.84s     Synthesize event
+    t =    11.13s     Wait for app.lumeverde.pelada842 to idle
+    t =    11.21s Tap "Delete permanently" Button
+    t =    11.21s     Wait for app.lumeverde.pelada842 to idle
+    t =    11.70s     Find the "Delete permanently" Button
+    t =    11.78s     Check for interrupting elements affecting "Delete permanently" Button
+    t =    11.82s         Wait for com.apple.springboard to idle
+    t =    11.83s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    11.83s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    11.84s     Synthesize event
+    t =    12.13s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.46s Tap "Done" Button
+    t =    12.46s     Wait for app.lumeverde.pelada842 to idle
+    t =    12.52s     Find the "Done" Button
+    t =    12.56s     Check for interrupting elements affecting "Done" Button
+    t =    12.59s         Wait for com.apple.springboard to idle
+    t =    12.60s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.61s Ignoring failure to get hierarchy for remote element in process 25896 (Error getting main window kAXErrorServerNotFound)
+    t =    12.61s     Synthesize event
+    t =    12.90s     Wait for app.lumeverde.pelada842 to idle
+    t =    13.28s Tap "Match day" Button
+    t =    13.28s     Wait for app.lumeverde.pelada842 to idle
+    t =    13.28s     Find the "Match day" Button
+    t =    13.30s Requesting snapshot of accessibility hierarchy for app with pid 26770
+/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/Tests/NiloChecks.swift:116: error: -[NiloChecks.nChecks test15DeleteLocalProfile] : Failed to tap "Match day" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x108e49220>.
+Sparse tree of matches:
+→Application, pid: 26770, label: 'Pelada Manager'
+  ↳Window (Main)
+    ↳Other
+      ↳Other
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳Other
+                ↳Other
+                  ↳Button, identifier: 'soccerball', label: 'Match day', Selected
+                    ↳Button, identifier: 'soccerball', label: 'Match day', Selected
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323520;
+}
+Automation type mismatch: computed Button from legacy attributes vs Cell from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 75;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemCell";
+    "XC_kAXXCAttributeTraits" = 146297323528;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370056;
+}
+Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 0;
+    "XC_kAXXCAttributeElementBaseType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeElementType" = "_UIFloatingTabBarItemView";
+    "XC_kAXXCAttributeTraits" = 8858370048;
+}
+See test report attachments for more detail.
+    t =    13.34s Tear Down
+Test Case '-[NiloChecks.nChecks test15DeleteLocalProfile]' failed (13.598 seconds).
+Test Suite 'nChecks' failed at 2026-11-15 16:08:24.345.
+	 Executed 14 tests, with 4 failures (0 unexpected) in 128.176 (128.189) seconds
+Test Suite 'NiloChecks.xctest' failed at 2026-11-15 16:08:24.345.
+	 Executed 14 tests, with 4 failures (0 unexpected) in 128.176 (128.190) seconds
+Test Suite 'All tests' failed at 2026-11-15 16:08:24.345.
+	 Executed 14 tests, with 4 failures (0 unexpected) in 128.176 (128.190) seconds
+2026-11-15 16:08:24.664 xcodebuild[25879:7645557]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-11-15 16:08:24.670 xcodebuild[25879:7644470] [MT] IDETestOperationsObserverDebug: 138.887 elapsed -- Testing started completed.
+2026-11-15 16:08:24.670 xcodebuild[25879:7644470] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-15 16:08:24.670 xcodebuild[25879:7644470] [MT] IDETestOperationsObserverDebug: 138.887 sec, +138.887 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/ipad-20261115T130551Z/Flow.xcresult
+
+Failing tests:
+	nChecks.test10CreateMatchRosterScoreAndPersistence()
+	nChecks.test11ShowcaseAndModeration()
+	nChecks.test14aLocalNotificationDelivery()
+	nChecks.test15DeleteLocalProfile()
+
+** TEST EXECUTE FAILED **
+
+Testing started

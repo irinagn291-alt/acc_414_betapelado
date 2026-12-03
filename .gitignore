@@ -1,0 +1,5 @@
+Artifacts/
+QA/*.xcresult/
+*.xcuserstate
+xcuserdata/
+.DS_Store

@@ -1,0 +1,63 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "F5FE2350-95F9-416B-8C9E-9BC30E773A84",
+        "deviceName" : "GF isolated manual-qa e92439c733ee48b2a0eb10afd59c72a3 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 2,
+      "passedTests" : 11,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "PeladaPitch · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 2,
+  "finishTime" : 1794741138.919,
+  "passedTests" : 11,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+    {
+      "issueType" : "Runtime Warning",
+      "message" : "Publishing changes from within view updates is not allowed, this will cause undefined behavior."
+    }
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1794740993.695,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Failed to tap \"confirm-action\" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x107630730>.\nSparse tree of matches:\n→Application, pid: 66066, label: 'Pelada Manager'\n  ↳Window (Main)\n    ↳Other\n      ↳Popover\n        ↳Other\n          ↳Other\n            ↳Other\n              ↳Other\n                ↳Other\n                  ↳Other\n                    ↳Other\n                      ↳Other\n                        ↳Other\n                          ↳Other\n                            ↳Sheet, label: 'Finish and save this report? Confirmed players will be recorded as having played.'\n                              ↳Other\n                                ↳Other\n                                  ↳Other\n                                    ↳ScrollView\n                                      ↳Other\n                                        ↳Other\n                                          ↳Button, identifier: 'confirm-action', label: 'Confirm'\n                                            ↳Button, identifier: 'confirm-action', label: 'Confirm'\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nSee test report attachments for more detail.",
+      "targetName" : "NiloChecks",
+      "testIdentifier" : 8,
+      "testIdentifierString" : "nChecks/test10CreateMatchRosterScoreAndPersistence()",
+      "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test10CreateMatchRosterScoreAndPersistence",
+      "testName" : "test10CreateMatchRosterScoreAndPersistence()"
+    },
+    {
+      "failureText" : "Failed to tap \"Don’t Allow\" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x1076309b0>.\nSparse tree of matches:\n→Application, pid: 65337, label: ' '\n  ↳Window (Main)\n    ↳Other\n      ↳Alert, identifier: 'kTCCServiceCalendar-staged-alert', label: 'Allow “Pelada Manager” to add events to your calendar?'\n        ↳Other\n          ↳Other\n            ↳Other\n              ↳ScrollView\n                ↳Other\n                  ↳Other\n                    ↳Button, identifier: 'kTCCServiceCalendar-deny-button', label: 'Don’t Allow'\n                      ↳Button, identifier: 'kTCCServiceCalendar-deny-button', label: 'Don’t Allow'",
+      "targetName" : "NiloChecks",
+      "testIdentifier" : 11,
+      "testIdentifierString" : "nChecks/test13CalendarAndLocationDenied()",
+      "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test13CalendarAndLocationDenied",
+      "testName" : "test13CalendarAndLocationDenied()"
+    }
+  ],
+  "title" : "Test - PeladaPitch",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 13
+}

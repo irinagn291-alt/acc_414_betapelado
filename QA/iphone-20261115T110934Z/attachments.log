@@ -1,0 +1,104 @@
+Skipped export for nChecks/test01MergeRetainsIndependentEditsAndTombstones(): no matching attachments
+
+Skipped export for nChecks/test02SeasonUsesFinalProtocolsAndFrozenAttendance(): no matching attachments
+
+Skipped export for nChecks/test03ClockPersistsElapsedTime(): no matching attachments
+
+Skipped export for nChecks/test04WeeklyStreakAndMissedWeek(): no matching attachments
+
+Skipped export for nChecks/test05ChatFilterAndScorerValidation(): no matching attachments
+
+Skipped export for nChecks/test06FullLocalRoundTrip(): no matching attachments
+
+Exported 5 attachments for: nChecks/test09LocalizedColdStarts():
+File: 6B863952-AF16-4D2E-9322-68C0078FDE54.png, suggested name: "locale-it_0_363D6AB8-70EE-4FBB-AEA3-92D5129B62D9.png"
+File: D0051EAA-50AA-4E1D-AD77-895D83B3783F.png, suggested name: "locale-fr_0_7413BC3E-37E1-4905-BBB2-850BB0CD3293.png"
+File: A7CE95D5-C61C-4E07-8B61-AD4744FA2E90.png, suggested name: "locale-de_0_91472434-D296-46D1-B6E2-091A125317C8.png"
+File: BA42991B-26FE-4769-884A-958A7321F2E8.png, suggested name: "locale-es_0_DA5A494C-752D-4990-8119-BD90E2128218.png"
+File: EB9213E2-3EA1-4A7C-B769-7459BEA1F39F.png, suggested name: "locale-pt-BR_0_AACA1887-3857-4621-96A0-95A6419D4436.png"
+
+Exported 56 attachments for: nChecks/test10CreateMatchRosterScoreAndPersistence():
+File: CE10548B-7C1C-49FA-B525-0B15B6FDD48A, suggested name: "UI Snapshot 2026-11-15 at 02.11.07 PM"
+File: D3ED1F40-623B-4D06-9437-6AAF331CC577, suggested name: "Synthesized Event 2026-11-15 at 02.11.07 PM"
+File: A916AF50-0216-419D-8F9F-991EC2CF05AC.png, suggested name: "02-live-score_0_C867C27A-111F-41D2-AA41-A748A433ADC4.png"
+File: B04022D7-2017-4800-BD38-68B07856FBFC, suggested name: "UI Snapshot 2026-11-15 at 02.11.06 PM"
+File: 4B30780A-795B-437A-A727-F40C89F7697B, suggested name: "Synthesized Event 2026-11-15 at 02.11.06 PM"
+File: D487CEC7-285B-48C1-9154-9C7C8C183E5A, suggested name: "UI Snapshot 2026-11-15 at 02.11.05 PM"
+File: EDE99C95-C9BA-4A31-86D8-2AE947C982EA, suggested name: "Synthesized Event 2026-11-15 at 02.11.06 PM"
+File: 9477B4A6-395F-4592-A239-4F6A66D657A8, suggested name: "UI Snapshot 2026-11-15 at 02.11.04 PM"
+File: 4262E2D3-9E24-4257-80F1-308739BCC35B, suggested name: "Synthesized Event 2026-11-15 at 02.11.04 PM"
+File: 98D318A6-CC69-4CCB-BE44-4E1C942FCEAC, suggested name: "UI Snapshot 2026-11-15 at 02.11.03 PM"
+File: 81DA0682-4D83-4C37-AC58-CC172B979FBC, suggested name: "Synthesized Event 2026-11-15 at 02.11.03 PM"
+File: C1A9DDC1-194C-47EC-B84B-4FC6FDE3630F, suggested name: "UI Snapshot 2026-11-15 at 02.11.01 PM"
+File: 2B4E669E-B6AD-44B8-BC13-1E0E3BB9444D, suggested name: "Synthesized Event 2026-11-15 at 02.11.01 PM"
+File: 85B8B357-477B-45E8-900D-B7886D6A344B, suggested name: "UI Snapshot 2026-11-15 at 02.11.00 PM"
+File: E6C70565-3075-4415-88C8-C4F0EE944F3D, suggested name: "Synthesized Event 2026-11-15 at 02.11.00 PM"
+File: 015D1CE3-3021-40E9-A489-13F363F7B5B2, suggested name: "UI Snapshot 2026-11-15 at 02.10.57 PM"
+File: 74513E62-139A-44E5-B40E-3F84CF049970, suggested name: "Synthesized Event 2026-11-15 at 02.10.58 PM"
+File: C6AF3AF8-3D32-4977-A287-297087E43D84, suggested name: "UI Snapshot 2026-11-15 at 02.10.57 PM"
+File: 6781ED56-2102-4A3C-BCA9-BD0AB26BBCFA, suggested name: "Synthesized Event 2026-11-15 at 02.10.57 PM"
+File: 8EE4D8B8-BA21-4148-9728-793C2D9AE440, suggested name: "UI Snapshot 2026-11-15 at 02.10.55 PM"
+File: D7331BE4-5969-4F68-AC5A-3985D5ADCD05, suggested name: "Synthesized Event 2026-11-15 at 02.10.55 PM"
+File: 2EF61B12-ECB2-43DF-B1FC-7EFD42FD4D64, suggested name: "UI Snapshot 2026-11-15 at 02.10.54 PM"
+File: 3E804CF8-A416-44A9-BF37-653047098192, suggested name: "Synthesized Event 2026-11-15 at 02.10.55 PM"
+File: 7679BC21-FF16-440A-AE22-EFCE8C7AFD5C, suggested name: "UI Snapshot 2026-11-15 at 02.10.54 PM"
+File: 2FE832ED-42AB-4725-B784-5B2700880345, suggested name: "Synthesized Event 2026-11-15 at 02.10.54 PM"
+File: 0089C8CD-D690-411B-B659-C7F01581161D, suggested name: "UI Snapshot 2026-11-15 at 02.10.53 PM"
+File: BBE784E5-A64B-4195-A3BD-CF6BEDB218B4, suggested name: "Synthesized Event 2026-11-15 at 02.10.54 PM"
+File: B82FF0DA-84FA-4023-9865-907C8FC252C3, suggested name: "UI Snapshot 2026-11-15 at 02.10.53 PM"
+File: 9C2DA135-B694-41C6-86F8-762227E15EE5, suggested name: "Synthesized Event 2026-11-15 at 02.10.53 PM"
+File: CDD0DDE8-F8F1-4778-BE7F-03F1A3579B1B, suggested name: "UI Snapshot 2026-11-15 at 02.10.52 PM"
+File: 71732A1C-962B-4E36-A8DB-7B504312A4A0, suggested name: "Synthesized Event 2026-11-15 at 02.10.52 PM"
+File: 18A67CF9-AAB5-4B66-B366-8B160030D7AB, suggested name: "UI Snapshot 2026-11-15 at 02.10.50 PM"
+File: 36527680-CC00-461B-AC82-BC8C1E909A1B, suggested name: "Synthesized Event 2026-11-15 at 02.10.50 PM"
+File: B094B94D-4784-48E5-A1BC-9D43C5E24E6D, suggested name: "UI Snapshot 2026-11-15 at 02.10.48 PM"
+File: 5C9C5CBB-FC4B-49BD-B7F5-D2428A9D11DE, suggested name: "Synthesized Event 2026-11-15 at 02.10.48 PM"
+File: 19C769AA-C733-4ECA-ACA1-3DAFCD484F9A, suggested name: "UI Snapshot 2026-11-15 at 02.10.48 PM"
+File: 137E3A01-6ADB-4938-B8D2-7120A88D999B, suggested name: "Synthesized Event 2026-11-15 at 02.10.48 PM"
+File: F0367EA6-5918-404C-8CC3-2E97DDB1A139, suggested name: "UI Snapshot 2026-11-15 at 02.10.47 PM"
+File: 71C12494-79D4-430D-A163-FFB2FC451AD6, suggested name: "Synthesized Event 2026-11-15 at 02.10.47 PM"
+File: D24CCF26-4D47-4A0D-B405-D59F8B6C3F28, suggested name: "UI Snapshot 2026-11-15 at 02.10.46 PM"
+File: DDC18C11-53B1-4213-A41C-2B1864A82F51, suggested name: "Synthesized Event 2026-11-15 at 02.10.46 PM"
+File: 1362A7A1-7780-49E2-BBFA-F892F146EF5C, suggested name: "UI Snapshot 2026-11-15 at 02.10.44 PM"
+File: 09680E2D-476C-463E-B986-8317717AFCC0, suggested name: "Synthesized Event 2026-11-15 at 02.10.44 PM"
+File: B688A15C-DE5D-4650-9872-9C0E5AAC44CA, suggested name: "UI Snapshot 2026-11-15 at 02.10.43 PM"
+File: C1C2BE7B-2B18-458C-A940-BD15F381D9B6, suggested name: "Synthesized Event 2026-11-15 at 02.10.44 PM"
+File: 2EA82F36-45C0-4582-A34D-29C56CBDB89C, suggested name: "UI Snapshot 2026-11-15 at 02.10.43 PM"
+File: F37D182F-048E-486B-8862-6EB6374B32EF, suggested name: "Synthesized Event 2026-11-15 at 02.10.43 PM"
+File: FA5AC41E-B1E6-41AA-91A3-ED91472DAC75, suggested name: "UI Snapshot 2026-11-15 at 02.10.42 PM"
+File: D4116EAD-0A14-47D2-BE29-FAFC8A5572A5, suggested name: "Synthesized Event 2026-11-15 at 02.10.42 PM"
+File: 38BBDA7F-BEBB-495C-A89B-A984F4EFACAE, suggested name: "UI Snapshot 2026-11-15 at 02.10.41 PM"
+File: 255A737C-A4F0-495D-BF45-C9098404048C, suggested name: "Synthesized Event 2026-11-15 at 02.10.41 PM"
+File: DE09F66E-E672-471C-966F-73308BEC0631.png, suggested name: "01-first-launch_0_0682B28E-3C8A-40E8-B3F4-F5C67AF0D0B4.png"
+File: 5B8A9BA2-5C74-4184-B09B-B1EA5C0249D2.mp4, suggested name: "Screen Recording 2026-11-15 at 02.10.36 PM.mp4"
+File: 87F4FE08-25EF-4891-B11D-7ACEB9545777.txt, suggested name: "Complete Issue Description.txt"
+File: 5F18878B-71B0-43B6-B6E1-3FFFE734B730.txt, suggested name: "App UI hierarchy for app.lumeverde_0_B9C7ACDA-F79C-474B-98AC-659F79A9C89A.pelada842"
+File: EA7391B7-4391-4A0A-ACEF-6A9E66259C9D, suggested name: "UI Snapshot 2026-11-15 at 02.11.08 PM"
+
+Exported 5 attachments for: nChecks/test11ShowcaseAndModeration():
+File: 3ECFA5AF-3F77-4930-8F34-316FDA5105D9.png, suggested name: "08-chat-approved_0_051A0F6D-084A-4D5B-B7EA-1CC9B7222555.png"
+File: D1F27B44-C940-4DB3-A5D2-4B8EC470D4A7.png, suggested name: "07-chat-pending_0_9F2840F5-4647-48C9-A778-FEBA448D965A.png"
+File: 421A7C1E-DF07-48AE-9B6F-5C3BF8823338.png, suggested name: "06-season_0_61884641-867E-49D9-9F59-672FC6F33E13.png"
+File: 571BAF68-EB0C-45EA-BC2E-39EC9C31D415.png, suggested name: "05-squad_0_D56BB7CB-8A32-43E2-85D8-F9B1343DCB72.png"
+File: 138BE919-A118-4826-9CD0-A27ED5B24483.png, suggested name: "04-matchday_0_65F67630-73F5-4A61-A9C8-A95CEE331C5E.png"
+
+Exported 1 attachment for: nChecks/test12PermissionFallbacks():
+File: 0D5D0D8C-F1AB-43AC-AAEB-997882B7B088.png, suggested name: "09-icloud-unavailable_0_732F392E-32C2-4670-BA66-8384D4134C4C.png"
+
+Exported 6 attachments for: nChecks/test13CalendarAndLocationDenied():
+File: 38F6DEEA-64D9-4B34-9EEF-5A556AA6820B, suggested name: "Synthesized Event 2026-11-15 at 02.11.46 PM"
+File: AB0F228A-892C-4EB0-AB42-B5F6C00707FB, suggested name: "Synthesized Event 2026-11-15 at 02.11.45 PM"
+File: 15F441FE-2275-4741-ACFC-BE3AFCEDB84F.mp4, suggested name: "Screen Recording 2026-11-15 at 02.11.39 PM.mp4"
+File: BC9C30BE-6B3A-49DC-94B3-47A15AA6A3F2.txt, suggested name: "Complete Issue Description.txt"
+File: D0F3E303-5282-491E-9DF9-F335F26BB23D.txt, suggested name: "App UI hierarchy for com.apple_0_EA9D7866-1DBA-4700-97E1-86E326868195.springboard"
+File: 66236511-4C31-4AF2-B7B1-FADB66EE89B2, suggested name: "UI Snapshot 2026-11-15 at 02.11.47 PM"
+
+Exported 3 attachments for: nChecks/test14WidgetPreviewsAndCountdown():
+File: AAE11FD7-E3D2-497B-94E2-101F93AFA25E.png, suggested name: "14-large-widget_0_175049BD-C37A-4BF2-B4E4-114C8BAAE62A.png"
+File: 2B53B74F-BCC3-4985-B649-34A4C1DC8C90.png, suggested name: "13-widget-previews_0_44380E27-CD41-467B-9578-249C48491219.png"
+File: 57D038D6-CE55-47BF-90CE-E7F9753324B3.png, suggested name: "12-countdown_0_0FF72F66-F039-4A0B-B959-8A45A926E104.png"
+
+Exported 1 attachment for: nChecks/test15DeleteLocalProfile():
+File: 1F471CEA-F000-4AE7-8FE3-B28926215E5C.png, suggested name: "15-profile-deleted_0_A32212D1-FEF6-436C-A597-92A6866ADAA8.png"
+
+Generated manifest file with attachment details: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/14_betnacional/02_pelada_manager/QA/iphone-20261115T110934Z/Attachments/manifest.json

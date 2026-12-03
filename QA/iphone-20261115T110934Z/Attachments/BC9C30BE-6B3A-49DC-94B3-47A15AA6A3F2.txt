@@ -1,0 +1,14 @@
+Failed to tap "Don’t Allow" Button: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x1076309b0>.
+Sparse tree of matches:
+→Application, pid: 65337, label: ' '
+  ↳Window (Main)
+    ↳Other
+      ↳Alert, identifier: 'kTCCServiceCalendar-staged-alert', label: 'Allow “Pelada Manager” to add events to your calendar?'
+        ↳Other
+          ↳Other
+            ↳Other
+              ↳ScrollView
+                ↳Other
+                  ↳Other
+                    ↳Button, identifier: 'kTCCServiceCalendar-deny-button', label: 'Don’t Allow'
+                      ↳Button, identifier: 'kTCCServiceCalendar-deny-button', label: 'Don’t Allow'

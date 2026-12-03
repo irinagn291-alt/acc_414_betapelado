@@ -1,0 +1,188 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "5C1E448E-799A-478B-9281-E6CAB57DF297.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-csv-share_0_27E169A4-041C-43C5-B230-DBD1CEEB4139.png",
+        "timestamp" : 1796182030.242
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "5A05C4FF-A605-4A41-8DBD-69B42A5B8793.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-final-table_0_58F5D46D-3A76-4822-AA6F-399A20FCB495.png",
+        "timestamp" : 1796182023.324
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "5A2CE8C2-0636-417A-9B9D-7988BE40EE60.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-recalculated-report_0_E374B691-E0F0-4B03-960A-B4885C1E843A.png",
+        "timestamp" : 1796182022.428
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "850233C6-F7C3-4105-8156-E1845F94D624.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-corrected-scoreboard_0_4A433F46-7D52-441B-B754-E60E27293EA3.png",
+        "timestamp" : 1796181997.46
+      }
+    ],
+    "testIdentifier" : "nChecks/test16SixTeamSeasonCorrectionExportAndPublicScoreboard()",
+    "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test16SixTeamSeasonCorrectionExportAndPublicScoreboard"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "38504452-759D-4D55-9549-40F6DE3F6FD2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-substitution-queue_0_7D007987-32EC-418E-B989-B25954CBEDFD.png",
+        "timestamp" : 1796182046.601
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "9B72376A-55E7-4960-8E5F-298C0345CA45.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-lineups_0_7711D02F-AB42-4E90-BA29-4E6F665494B1.png",
+        "timestamp" : 1796182044.862
+      }
+    ],
+    "testIdentifier" : "nChecks/test17PlanSwapAndApplySubstitution()",
+    "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test17PlanSwapAndApplySubstitution"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "1F4A6AA4-C2D6-40D8-84BA-546CCDBC8D30.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "captain-result_0_98155679-FAF2-4320-9F71-F15BC23F00FA.png",
+        "timestamp" : 1796182073.849
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "68926FBC-DFE0-4BD1-8E4D-3E848B80CE3D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "captain-match-before_0_2420D078-84FF-4C03-BD89-4A06691BCB96.png",
+        "timestamp" : 1796182068.564
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "3221C3B4-B955-47DD-9387-119F683FB602.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "captain-action_0_41D58CD5-612F-4666-A090-CDE37B9B1751.png",
+        "timestamp" : 1796182062.876
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "5DC1CE8F-23D3-4FFA-9997-E7E13BEC8018.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "captain-action-before_0_9469E532-EA81-4199-9A89-A1BED9968BC5.png",
+        "timestamp" : 1796182059.884
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "793643DD-067F-465D-B10A-31F1AEE5B541.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "captain-entry_0_940564CF-9BDF-42B7-BA2B-A81B1A19A85A.png",
+        "timestamp" : 1796182057.116
+      }
+    ],
+    "testIdentifier" : "nChecks/test18CaptainBoardDragButtonAndMatchTape()",
+    "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test18CaptainBoardDragButtonAndMatchTape"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "5606D143-BFA6-4DAB-9327-6D2E60EEA1F2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "captain-settings-name_0_DA915362-1CA6-4EE8-9345-26BE3CCAE0C7.png",
+        "timestamp" : 1796182116.658
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "595BAEA2-9A41-4824-B18F-ED773BB192A3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-after-relaunch_0_21390BF3-07CA-4A0A-8078-F8EC23666CEA.png",
+        "timestamp" : 1796182112.921
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "1F4FFE21-D56A-4AE8-96EF-FD9A00588F2B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-after-skip_0_12B40ADB-7F6E-48D5-9876-C8969E243584.png",
+        "timestamp" : 1796182107.325
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "01976AA0-FC01-4804-8FB2-D6946DBAA20D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-real-action_0_DBC62B71-BAD9-49A8-97BC-A120DA1C8ECD.png",
+        "timestamp" : 1796182099.465
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "2DAA5C96-280B-45E6-85AE-17F2E925BE67.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-score_0_BA460D2A-3991-4001-A4CE-67A63DBACF71.png",
+        "timestamp" : 1796182088.53
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "824D3DD4-E1E8-42B2-B595-6709DBB60A51.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-lineups_0_0573CB65-61B8-46F0-A5C8-B593FF176D54.png",
+        "timestamp" : 1796182084.079
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7650903B-62E3-4132-B965-AB1B37CD7C96",
+        "deviceName" : "GF isolated manual-qa 03ee4e7f9b63490f9e14eb04c40c8f5e iPad Pro 13-inch (M5)",
+        "exportedFileName" : "76A7ADC0-CD0C-403B-BD76-4660178736EA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "intro-magnet_0_4C991B3A-1238-40C4-B01E-BF6C46627688.png",
+        "timestamp" : 1796182079.617
+      }
+    ],
+    "testIdentifier" : "nChecks/test19CaptainIntroInteractiveSkipAndRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test19CaptainIntroInteractiveSkipAndRelaunch"
+  }
+]

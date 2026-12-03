@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "17CCC967-A993-4E93-980C-B5E9035BE0AC",
+        "deviceName" : "GF isolated manual-qa 74b8d6ef697c47568749490424d8fd55 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "E4894CB9-854D-4EDB-8AEB-C6868125F53A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-csv-share_0_B022B91C-DE63-49A3-A4D9-1CB9BF314D4B.png",
+        "timestamp" : 1796164785.208
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "17CCC967-A993-4E93-980C-B5E9035BE0AC",
+        "deviceName" : "GF isolated manual-qa 74b8d6ef697c47568749490424d8fd55 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "BAF6553E-DFC8-4947-9C68-362AC89FD095.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-final-table_0_8CF0A5AA-B113-44BD-827E-06A033A993B2.png",
+        "timestamp" : 1796164781.457
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "17CCC967-A993-4E93-980C-B5E9035BE0AC",
+        "deviceName" : "GF isolated manual-qa 74b8d6ef697c47568749490424d8fd55 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "072B8EE1-3674-4FF6-A174-0E0AAF1B252E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-recalculated-report_0_34523C79-5EAB-4625-BE99-8A14FBE58A52.png",
+        "timestamp" : 1796164780.567
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "17CCC967-A993-4E93-980C-B5E9035BE0AC",
+        "deviceName" : "GF isolated manual-qa 74b8d6ef697c47568749490424d8fd55 iPad Pro 13-inch (M5)",
+        "exportedFileName" : "D95CEFDB-D4E9-4131-A492-AC332FD0C64C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "betapelado-corrected-scoreboard_0_D59480AF-41A6-4100-B884-493FCC369504.png",
+        "timestamp" : 1796164757.612
+      }
+    ],
+    "testIdentifier" : "nChecks/test16SixTeamSeasonCorrectionExportAndPublicScoreboard()",
+    "testIdentifierURL" : "test://com.apple.xcode/PeladaPitch/NiloChecks/nChecks/test16SixTeamSeasonCorrectionExportAndPublicScoreboard"
+  }
+]
