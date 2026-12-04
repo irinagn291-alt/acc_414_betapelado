@@ -192,10 +192,12 @@ enum ScreenshotScreen: String, CaseIterable {
 
  var body: some Scene {
   WindowGroup {
-   launchContent
-    .environmentObject(q).environment(\.locale,kLocale).preferredColorScheme(.dark)
-    .task { if q.a.notifications { await q.notices() }; await q.reconcile() }
-    .onChange(of:phase) { _, value in if value == .active { Task { await q.reconcile() } } }
+   LaunchContent {
+    launchContent
+     .environmentObject(q).environment(\.locale,kLocale).preferredColorScheme(.dark)
+     .task { if q.a.notifications { await q.notices() }; await q.reconcile() }
+     .onChange(of:phase) { _, value in if value == .active { Task { await q.reconcile() } } }
+   }
   }
  }
 

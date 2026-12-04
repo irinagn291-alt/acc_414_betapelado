@@ -56,5 +56,22 @@
 	<string>Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Native navigation</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.peladamanager.app</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Use the camera to take a photo or video to attach to a form.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Use the microphone to record sound in a video you attach to a form.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose photos or videos from your library to attach to a form.</string>
 </dict>
 </plist>

@@ -1,458 +1,506 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "NSCalendarsUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add a chosen pickup match to your calendar."
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adicione uma pelada escolhida ao seu calendário."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Añade el partido que elijas a tu calendario."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ein gewähltes Freizeitspiel im Kalender speichern."
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ajoutez le match choisi à votre calendrier."
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aggiungi al calendario la partita scelta."
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Voeg een gekozen wedstrijd toe aan je agenda."
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選んだ試合をカレンダーに追加します。"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "선택한 경기를 캘린더에 추가합니다."
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lägg till en vald match i din kalender."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Føj en valgt kamp til din kalender."
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Legg til en valgt kamp i kalenderen."
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lisää valittu ottelu kalenteriisi."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "en-US": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add a chosen pickup match to your calendar."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add a chosen pickup match to your calendar."
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add a chosen pickup match to your calendar."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add a chosen pickup match to your calendar."
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ajoutez le match choisi à votre calendrier."
-          }
-        }
-      }
-    },
-    "NSCalendarsWriteOnlyAccessUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save only the match you choose, without reading your other calendar events."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Salve só o jogo escolhido, sem ler seus outros eventos."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guarda solo el partido elegido, sin leer tus otros eventos."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nur das gewählte Spiel speichern, ohne andere Termine zu lesen."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enregistrez uniquement le match choisi, sans lire vos autres événements."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Salva solo la partita scelta, senza leggere gli altri eventi."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bewaar alleen de door jou gekozen wedstrijd. Andere agenda-afspraken worden niet gelezen."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選んだ試合のみを保存し、既存の予定は読み取りません。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "선택한 경기만 저장하며 기존 일정은 읽지 않습니다."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lägg bara till den match du väljer. Övriga händelser läses inte."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gem kun den valgte kamp. Dine øvrige kalenderbegivenheder læses ikke."
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lagre bare kampen du velger. Andre kalenderhendelser leses ikke."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lisää vain valittu ottelu. Muita kalenteritapahtumia ei lueta."
-          }
-        },
-        "en-US": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save only the match you choose, without reading your other calendar events."
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save only the match you choose, without reading your other calendar events."
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save only the match you choose, without reading your other calendar events."
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save only the match you choose, without reading your other calendar events."
-          }
-        },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enregistrez uniquement le match choisi, sans lire vos autres événements."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betapelado"
           }
         }
       }
     },
-    "NSLocationWhenInUseUsageDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordene os campos por distância aproximada ao buscar locais próximos. Sua posição não é guardada."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordena campos por distancia aproximada al buscar lugares cercanos. Tu posición no se guarda."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gespeicherte Plätze nach ungefährer Entfernung sortieren. Deine Position wird nicht gespeichert."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Triez les terrains proches par distance approximative. Votre position n’est pas enregistrée."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordina i campi per distanza approssimativa. La posizione non viene salvata."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sorteer opgeslagen velden op geschatte afstand. Je positie wordt niet bewaard."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存した会場をおおよその距離順に並べます。位置情報は保存しません。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "저장한 경기장을 대략적인 거리순으로 정렬합니다. 위치는 저장하지 않습니다."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sortera sparade planer efter ungefärligt avstånd. Din plats sparas inte."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sortér gemte baner efter omtrentligt afstand. Din position gemmes ikke."
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sorter lagrede baner etter omtrentlig avstand. Posisjonen din lagres ikke."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Järjestä tallennetut kentät arvioidun etäisyyden mukaan. Sijaintiasi ei tallenneta."
-          }
-        },
-        "en-US": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
-          }
-        },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Triez les terrains proches par distance approximative. Votre position n’est pas enregistrée."
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Betapelado"
           }
         }
       }
     },
-    "CFBundleDisplayName": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+    "NSCalendarsUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Føj en valgt kamp til din kalender."
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein gewähltes Freizeitspiel im Kalender speichern."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a chosen pickup match to your calendar."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a chosen pickup match to your calendar."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a chosen pickup match to your calendar."
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a chosen pickup match to your calendar."
           }
         },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a chosen pickup match to your calendar."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade el partido que elijas a tu calendario."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää valittu ottelu kalenteriisi."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez le match choisi à votre calendrier."
           }
         },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez le match choisi à votre calendrier."
           }
         },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi al calendario la partita scelta."
           }
         },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選んだ試合をカレンダーに追加します。"
           }
         },
-        "en-US": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 경기를 캘린더에 추가합니다."
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legg til en valgt kamp i kalenderen."
           }
         },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeg een gekozen wedstrijd toe aan je agenda."
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adicione uma pelada escolhida ao seu calendário."
           }
         },
-        "fr-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betapelado"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg till en vald match i din kalender."
+          }
+        }
+      }
+    },
+    "NSCalendarsWriteOnlyAccessUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gem kun den valgte kamp. Dine øvrige kalenderbegivenheder læses ikke."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur das gewählte Spiel speichern, ohne andere Termine zu lesen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save only the match you choose, without reading your other calendar events."
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save only the match you choose, without reading your other calendar events."
+          }
+        },
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save only the match you choose, without reading your other calendar events."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save only the match you choose, without reading your other calendar events."
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save only the match you choose, without reading your other calendar events."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda solo el partido elegido, sin leer tus otros eventos."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisää vain valittu ottelu. Muita kalenteritapahtumia ei lueta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrez uniquement le match choisi, sans lire vos autres événements."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrez uniquement le match choisi, sans lire vos autres événements."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva solo la partita scelta, senza leggere gli altri eventi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選んだ試合のみを保存し、既存の予定は読み取りません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 경기만 저장하며 기존 일정은 읽지 않습니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lagre bare kampen du velger. Andre kalenderhendelser leses ikke."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewaar alleen de door jou gekozen wedstrijd. Andere agenda-afspraken worden niet gelezen."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salve só o jogo escolhido, sem ler seus outros eventos."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lägg bara till den match du väljer. Övriga händelser läses inte."
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the camera to take a photo or video to attach to a form."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortér gemte baner efter omtrentligt afstand. Din position gemmes ikke."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeicherte Plätze nach ungefährer Entfernung sortieren. Deine Position wird nicht gespeichert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
+          }
+        },
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort saved fields by approximate distance while you browse nearby venues. Your position is not stored."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordena campos por distancia aproximada al buscar lugares cercanos. Tu posición no se guarda."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Järjestä tallennetut kentät arvioidun etäisyyden mukaan. Sijaintiasi ei tallenneta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Triez les terrains proches par distance approximative. Votre position n’est pas enregistrée."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Triez les terrains proches par distance approximative. Votre position n’est pas enregistrée."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordina i campi per distanza approssimativa. La posizione non viene salvata."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存した会場をおおよその距離順に並べます。位置情報は保存しません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장한 경기장을 대략적인 거리순으로 정렬합니다. 위치는 저장하지 않습니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorter lagrede baner etter omtrentlig avstand. Posisjonen din lagres ikke."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorteer opgeslagen velden op geschatte afstand. Je positie wordt niet bewaard."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordene os campos por distância aproximada ao buscar locais próximos. Sua posição não é guardada."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortera sparade planer efter ungefärligt avstånd. Din plats sparas inte."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Privacy - Microphone Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the microphone to record sound in a video you attach to a form."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "comment" : "Privacy - Photo Library Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Choose photos or videos from your library to attach to a form."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
